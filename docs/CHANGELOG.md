@@ -15,3 +15,7 @@ All notable changes are documented here.
 - chore: pin trigger.dev packages to stable release
 
 
+### 2022-01-20
+- feat: add vector store integration for context retrieval
+
+
