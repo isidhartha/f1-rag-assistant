@@ -23,3 +23,7 @@ All notable changes are documented here.
 - chore: update openai package to latest stable
 
 
+### 2022-01-26
+- docs: add RAG pipeline explanation to architecture.md
+
+
