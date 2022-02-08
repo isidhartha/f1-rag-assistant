@@ -35,3 +35,7 @@ All notable changes are documented here.
 - feat: implement structured JSON logging for all operations
 
 
+### 2022-02-08
+- feat: implement OpenAI embeddings for semantic indexing
+
+
