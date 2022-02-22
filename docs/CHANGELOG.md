@@ -39,3 +39,7 @@ All notable changes are documented here.
 - feat: implement OpenAI embeddings for semantic indexing
 
 
+### 2022-02-22
+- feat: add chart image generation and email attachment
+
+
