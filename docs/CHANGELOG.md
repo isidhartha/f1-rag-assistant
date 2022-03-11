@@ -55,3 +55,7 @@ All notable changes are documented here.
 - feat: add sector allocation breakdown in portfolio report
 
 
+### 2022-03-11
+- feat: add OpenAI GPT-4o integration for content generation
+
+
