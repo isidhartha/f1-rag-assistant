@@ -59,3 +59,7 @@ All notable changes are documented here.
 - feat: add OpenAI GPT-4o integration for content generation
 
 
+### 2022-03-14
+- feat: implement yfin.dev price fetch per ticker symbol
+
+
