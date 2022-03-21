@@ -67,3 +67,7 @@ All notable changes are documented here.
 - feat: implement RAG document ingestion pipeline
 
 
+### 2022-03-21
+- feat: implement FastF1 Python subprocess integration
+
+
