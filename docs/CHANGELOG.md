@@ -79,3 +79,7 @@ All notable changes are documented here.
 - feat: implement Trigger.dev scheduled job scaffold
 
 
+### 2022-03-26
+- fix: resolve Trigger.dev job timeout for large portfolios
+
+
