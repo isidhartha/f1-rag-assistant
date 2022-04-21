@@ -99,3 +99,7 @@ All notable changes are documented here.
 - feat: implement top-K context retrieval by cosine similarity
 
 
+### 2022-04-21
+- feat: add exponential backoff retry for API failures
+
+
