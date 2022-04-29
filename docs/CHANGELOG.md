@@ -107,3 +107,7 @@ All notable changes are documented here.
 - feat: implement top-K context retrieval by cosine similarity
 
 
+### 2022-04-29
+- fix: handle Resend API rate limiting with retry logic
+
+
