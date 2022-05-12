@@ -111,3 +111,7 @@ All notable changes are documented here.
 - fix: handle Resend API rate limiting with retry logic
 
 
+### 2022-05-12
+- feat: implement performance comparison vs benchmark
+
+
