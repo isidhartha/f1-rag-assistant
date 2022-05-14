@@ -115,3 +115,7 @@ All notable changes are documented here.
 - feat: implement performance comparison vs benchmark
 
 
+### 2022-05-14
+- feat: add exponential backoff retry for API failures
+
+
