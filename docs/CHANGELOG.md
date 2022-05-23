@@ -123,3 +123,7 @@ All notable changes are documented here.
 - refactor: separate data fetching from job orchestration
 
 
+### 2022-05-23
+- test: add Zod schema validation tests
+
+
