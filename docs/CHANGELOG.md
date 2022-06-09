@@ -143,3 +143,7 @@ All notable changes are documented here.
 - fix: fix Zod union type validation for optional fields
 
 
+### 2022-06-09
+- feat: implement Resend email dispatch with HTML template
+
+
