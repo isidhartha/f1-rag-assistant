@@ -147,3 +147,7 @@ All notable changes are documented here.
 - feat: implement Resend email dispatch with HTML template
 
 
+### 2022-06-09
+- test: add Zod schema validation tests
+
+
