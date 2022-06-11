@@ -151,3 +151,7 @@ All notable changes are documented here.
 - test: add Zod schema validation tests
 
 
+### 2022-06-11
+- fix: handle missing race data for sprint race weekends
+
+
