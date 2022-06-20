@@ -167,3 +167,7 @@ All notable changes are documented here.
 - perf: implement parallel ticker fetching with Promise.all
 
 
+### 2022-06-20
+- test: add Zod schema validation tests
+
+
