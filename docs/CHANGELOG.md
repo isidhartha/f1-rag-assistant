@@ -179,3 +179,7 @@ All notable changes are documented here.
 - feat: add exponential backoff retry for API failures
 
 
+### 2022-06-24
+- feat: implement Resend email dispatch with HTML template
+
+
