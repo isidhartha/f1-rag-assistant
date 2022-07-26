@@ -203,3 +203,7 @@ All notable changes are documented here.
 - fix: fix text chunking at Unicode character boundaries
 
 
+### 2022-07-26
+- fix: resolve job retry causing duplicate email delivery
+
+
