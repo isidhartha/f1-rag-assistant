@@ -199,3 +199,7 @@ All notable changes are documented here.
 - docs: update docs/API.md with job input and output schema
 
 
+### 2022-07-26
+- fix: fix text chunking at Unicode character boundaries
+
+
