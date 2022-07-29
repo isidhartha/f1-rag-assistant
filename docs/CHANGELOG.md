@@ -207,3 +207,7 @@ All notable changes are documented here.
 - fix: resolve job retry causing duplicate email delivery
 
 
+### 2022-07-29
+- feat: implement structured race summary prompt template
+
+
