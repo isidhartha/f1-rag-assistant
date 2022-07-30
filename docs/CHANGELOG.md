@@ -211,3 +211,7 @@ All notable changes are documented here.
 - feat: implement structured race summary prompt template
 
 
+### 2022-07-30
+- feat: add environment variable validation on startup
+
+
