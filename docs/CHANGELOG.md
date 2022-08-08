@@ -227,3 +227,7 @@ All notable changes are documented here.
 - refactor: separate ingest and query into distinct CLI commands
 
 
+### 2022-08-08
+- fix: fix OpenAI token limit for long race summaries
+
+
