@@ -231,3 +231,7 @@ All notable changes are documented here.
 - fix: fix OpenAI token limit for long race summaries
 
 
+### 2022-08-09
+- feat: implement FastF1 Python subprocess integration
+
+
