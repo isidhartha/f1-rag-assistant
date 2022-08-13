@@ -239,3 +239,7 @@ All notable changes are documented here.
 - docs: document portfolio CSV format with example
 
 
+### 2022-08-13
+- fix: fix Zod union type validation for optional fields
+
+
