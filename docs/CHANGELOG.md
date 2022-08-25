@@ -251,3 +251,7 @@ All notable changes are documented here.
 - fix: resolve job retry causing duplicate email delivery
 
 
+### 2022-08-25
+- feat: add chart image generation and email attachment
+
+
