@@ -259,3 +259,7 @@ All notable changes are documented here.
 - test: add unit tests for portfolio CSV parser
 
 
+### 2022-09-07
+- fix: handle yFinance symbol not found error gracefully
+
+
