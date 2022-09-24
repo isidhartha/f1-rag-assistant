@@ -267,3 +267,7 @@ All notable changes are documented here.
 - feat: add Zod validation for all job input and output types
 
 
+### 2022-09-24
+- docs: add RAG pipeline explanation to architecture.md
+
+
