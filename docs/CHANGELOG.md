@@ -279,3 +279,7 @@ All notable changes are documented here.
 - fix: handle cold-start API key validation failure
 
 
+### 2022-09-30
+- style: fix eslint violations across job handlers
+
+
