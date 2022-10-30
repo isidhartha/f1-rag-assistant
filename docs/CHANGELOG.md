@@ -287,3 +287,7 @@ All notable changes are documented here.
 - chore: update TypeScript to 5.4
 
 
+### 2022-10-30
+- chore: update openai package to latest stable
+
+
