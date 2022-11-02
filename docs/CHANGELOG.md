@@ -295,3 +295,7 @@ All notable changes are documented here.
 - chore: add husky pre-commit hooks for lint and format
 
 
+### 2022-11-02
+- feat: add weekly cron schedule via Trigger.dev API
+
+
