@@ -303,3 +303,7 @@ All notable changes are documented here.
 - fix: resolve HTML entity encoding in email template
 
 
+### 2022-11-10
+- docs: document all required environment variables
+
+
