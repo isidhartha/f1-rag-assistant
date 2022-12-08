@@ -327,3 +327,7 @@ All notable changes are documented here.
 - feat: add environment variable validation on startup
 
 
+### 2022-12-08
+- test: add mock-based test for OpenAI API call
+
+
