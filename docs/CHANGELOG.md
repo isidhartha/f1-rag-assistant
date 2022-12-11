@@ -335,3 +335,7 @@ All notable changes are documented here.
 - style: fix eslint violations across job handlers
 
 
+### 2022-12-11
+- fix: handle empty vector store gracefully on first query
+
+
