@@ -343,3 +343,7 @@ All notable changes are documented here.
 - refactor: separate data fetching from job orchestration
 
 
+### 2022-12-20
+- feat: add sector allocation breakdown in portfolio report
+
+
