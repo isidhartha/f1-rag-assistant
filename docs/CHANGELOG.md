@@ -351,3 +351,7 @@ All notable changes are documented here.
 - feat: add chart image generation and email attachment
 
 
+### 2022-12-27
+- chore: add husky pre-commit hooks for lint and format
+
+
