@@ -355,3 +355,7 @@ All notable changes are documented here.
 - chore: add husky pre-commit hooks for lint and format
 
 
+### 2023-01-04
+- feat: implement structured race summary prompt template
+
+
