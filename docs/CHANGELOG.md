@@ -371,3 +371,7 @@ All notable changes are documented here.
 - feat: implement structured race summary prompt template
 
 
+### 2023-01-19
+- feat: implement dry-run mode for testing without email send
+
+
