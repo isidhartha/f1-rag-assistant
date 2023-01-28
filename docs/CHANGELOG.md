@@ -383,3 +383,7 @@ All notable changes are documented here.
 - feat: implement OpenAI embeddings for semantic indexing
 
 
+### 2023-01-28
+- feat: implement RAG document ingestion pipeline
+
+
