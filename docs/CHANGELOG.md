@@ -387,3 +387,7 @@ All notable changes are documented here.
 - feat: implement RAG document ingestion pipeline
 
 
+### 2023-02-04
+- test: add Zod schema validation tests
+
+
