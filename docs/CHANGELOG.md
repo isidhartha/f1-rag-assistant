@@ -391,3 +391,7 @@ All notable changes are documented here.
 - test: add Zod schema validation tests
 
 
+### 2023-02-05
+- feat: add Zod validation for all job input and output types
+
+
