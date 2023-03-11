@@ -403,3 +403,7 @@ All notable changes are documented here.
 - feat: implement OpenAI embeddings for semantic indexing
 
 
+### 2023-03-11
+- fix: resolve Trigger.dev job timeout for large portfolios
+
+
