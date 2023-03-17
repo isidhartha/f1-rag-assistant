@@ -407,3 +407,7 @@ All notable changes are documented here.
 - fix: resolve Trigger.dev job timeout for large portfolios
 
 
+### 2023-03-17
+- fix: handle missing race data for sprint race weekends
+
+
