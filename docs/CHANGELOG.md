@@ -423,3 +423,7 @@ All notable changes are documented here.
 - docs: update docs/API.md with job input and output schema
 
 
+### 2023-03-29
+- style: run prettier on all TypeScript source files
+
+
