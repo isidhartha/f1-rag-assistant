@@ -435,3 +435,7 @@ All notable changes are documented here.
 - feat: implement structured JSON logging for all operations
 
 
+### 2023-04-05
+- chore: update openai package to latest stable
+
+
