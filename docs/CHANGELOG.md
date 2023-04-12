@@ -447,3 +447,7 @@ All notable changes are documented here.
 - feat: implement RAG document ingestion pipeline
 
 
+### 2023-04-12
+- docs: add RAG pipeline explanation to architecture.md
+
+
