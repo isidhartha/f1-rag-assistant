@@ -467,3 +467,7 @@ All notable changes are documented here.
 - fix: resolve job retry causing duplicate email delivery
 
 
+### 2023-05-01
+- feat: implement HTML email template with performance tables
+
+
