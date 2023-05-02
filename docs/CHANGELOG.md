@@ -471,3 +471,7 @@ All notable changes are documented here.
 - feat: implement HTML email template with performance tables
 
 
+### 2023-05-02
+- test: add mock-based test for OpenAI API call
+
+
