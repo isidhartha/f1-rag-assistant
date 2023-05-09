@@ -479,3 +479,7 @@ All notable changes are documented here.
 - docs: add RAG pipeline explanation to architecture.md
 
 
+### 2023-05-09
+- docs: add troubleshooting guide for common API errors
+
+
