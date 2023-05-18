@@ -491,3 +491,7 @@ All notable changes are documented here.
 - style: run prettier on all TypeScript source files
 
 
+### 2023-05-18
+- fix: resolve job retry causing duplicate email delivery
+
+
