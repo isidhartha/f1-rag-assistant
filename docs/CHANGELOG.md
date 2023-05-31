@@ -499,3 +499,7 @@ All notable changes are documented here.
 - feat: add configurable text chunking with overlap
 
 
+### 2023-05-31
+- chore: update openai package to latest stable
+
+
