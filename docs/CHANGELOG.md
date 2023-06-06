@@ -511,3 +511,7 @@ All notable changes are documented here.
 - perf: cache embeddings for repeated identical queries
 
 
+### 2023-06-06
+- refactor: extract HTML email template to separate module
+
+
