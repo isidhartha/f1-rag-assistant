@@ -515,3 +515,7 @@ All notable changes are documented here.
 - refactor: extract HTML email template to separate module
 
 
+### 2023-06-10
+- fix: fix timestamp formatting in email footer
+
+
