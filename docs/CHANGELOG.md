@@ -519,3 +519,7 @@ All notable changes are documented here.
 - fix: fix timestamp formatting in email footer
 
 
+### 2023-06-10
+- feat: implement OpenAI embeddings for semantic indexing
+
+
