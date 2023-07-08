@@ -579,3 +579,7 @@ All notable changes are documented here.
 - refactor: extract all prompt templates to constants file
 
 
+### 2023-07-08
+- feat: implement dry-run mode for testing without email send
+
+
