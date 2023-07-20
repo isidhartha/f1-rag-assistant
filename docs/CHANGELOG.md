@@ -583,3 +583,7 @@ All notable changes are documented here.
 - feat: implement dry-run mode for testing without email send
 
 
+### 2023-07-20
+- docs: add troubleshooting guide for common API errors
+
+
