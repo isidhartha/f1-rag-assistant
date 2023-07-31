@@ -603,3 +603,7 @@ All notable changes are documented here.
 - feat: implement yfin.dev price fetch per ticker symbol
 
 
+### 2023-07-31
+- feat: implement CLI for ingest and query commands
+
+
