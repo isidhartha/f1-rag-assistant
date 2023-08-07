@@ -607,3 +607,7 @@ All notable changes are documented here.
 - feat: implement CLI for ingest and query commands
 
 
+### 2023-08-07
+- perf: reduce HTML email template render time
+
+
