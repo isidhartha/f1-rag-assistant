@@ -615,3 +615,7 @@ All notable changes are documented here.
 - fix: handle cold-start API key validation failure
 
 
+### 2023-08-08
+- test: add Zod schema validation tests
+
+
