@@ -631,3 +631,7 @@ All notable changes are documented here.
 - docs: update docs/API.md with job input and output schema
 
 
+### 2023-08-22
+- feat: implement FastF1 Python subprocess integration
+
+
