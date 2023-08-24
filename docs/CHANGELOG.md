@@ -639,3 +639,7 @@ All notable changes are documented here.
 - feat: implement performance comparison vs benchmark
 
 
+### 2023-08-24
+- style: fix eslint violations across job handlers
+
+
