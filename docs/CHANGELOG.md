@@ -651,3 +651,7 @@ All notable changes are documented here.
 - style: run prettier on all TypeScript source files
 
 
+### 2023-09-13
+- fix: fix timestamp formatting in email footer
+
+
