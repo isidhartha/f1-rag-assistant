@@ -659,3 +659,7 @@ All notable changes are documented here.
 - test: add email template rendering snapshot test
 
 
+### 2023-09-21
+- perf: reduce HTML email template render time
+
+
