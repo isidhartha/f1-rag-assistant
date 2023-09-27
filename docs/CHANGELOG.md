@@ -667,3 +667,7 @@ All notable changes are documented here.
 - test: add mock-based test for OpenAI API call
 
 
+### 2023-09-27
+- refactor: extract all prompt templates to constants file
+
+
