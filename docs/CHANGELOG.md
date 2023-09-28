@@ -671,3 +671,7 @@ All notable changes are documented here.
 - refactor: extract all prompt templates to constants file
 
 
+### 2023-09-28
+- fix: handle Resend API rate limiting with retry logic
+
+
