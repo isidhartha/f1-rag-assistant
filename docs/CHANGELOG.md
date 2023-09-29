@@ -675,3 +675,7 @@ All notable changes are documented here.
 - fix: handle Resend API rate limiting with retry logic
 
 
+### 2023-09-29
+- test: add integration test for Trigger.dev job definition
+
+
