@@ -699,3 +699,7 @@ All notable changes are documented here.
 - refactor: consolidate error handling into middleware wrapper
 
 
+### 2023-10-23
+- feat: add webhook trigger support alongside scheduled runs
+
+
