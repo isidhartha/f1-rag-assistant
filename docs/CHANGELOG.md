@@ -707,3 +707,7 @@ All notable changes are documented here.
 - fix: handle missing race data for sprint race weekends
 
 
+### 2023-10-29
+- perf: implement parallel ticker fetching with Promise.all
+
+
