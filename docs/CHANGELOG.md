@@ -727,3 +727,7 @@ All notable changes are documented here.
 - chore: pin trigger.dev packages to stable release
 
 
+### 2023-11-15
+- chore: update TypeScript to 5.4
+
+
