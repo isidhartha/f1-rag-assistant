@@ -735,3 +735,7 @@ All notable changes are documented here.
 - test: add mock-based test for OpenAI API call
 
 
+### 2023-11-16
+- fix: fix text chunking at Unicode character boundaries
+
+
