@@ -755,3 +755,7 @@ All notable changes are documented here.
 - docs: update README with Trigger.dev setup walkthrough
 
 
+### 2023-11-30
+- feat: implement top-K context retrieval by cosine similarity
+
+
