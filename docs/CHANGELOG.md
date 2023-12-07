@@ -11,3 +11,7 @@ All notable changes are documented here.
 - fix: resolve race condition in parallel ticker fetch
 
 
+### 2022-01-15
+- chore: pin trigger.dev packages to stable release
+
+
