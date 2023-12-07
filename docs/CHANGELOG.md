@@ -763,3 +763,7 @@ All notable changes are documented here.
 - chore: update openai package to latest stable
 
 
+### 2023-12-07
+- fix: fix text chunking at Unicode character boundaries
+
+
