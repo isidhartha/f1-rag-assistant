@@ -771,3 +771,7 @@ All notable changes are documented here.
 - docs: document portfolio CSV format with example
 
 
+### 2023-12-12
+- refactor: consolidate all API client configuration
+
+
