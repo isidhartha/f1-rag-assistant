@@ -31,3 +31,7 @@ All notable changes are documented here.
 - feat: add environment variable validation on startup
 
 
+### 2022-01-28
+- feat: implement structured JSON logging for all operations
+
+
