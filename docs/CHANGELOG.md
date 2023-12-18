@@ -783,3 +783,7 @@ All notable changes are documented here.
 - feat: add environment variable validation on startup
 
 
+### 2023-12-18
+- fix: fix Zod union type validation for optional fields
+
+
