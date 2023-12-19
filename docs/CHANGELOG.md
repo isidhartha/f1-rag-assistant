@@ -787,3 +787,7 @@ All notable changes are documented here.
 - fix: fix Zod union type validation for optional fields
 
 
+### 2023-12-19
+- test: add mock-based test for OpenAI API call
+
+
