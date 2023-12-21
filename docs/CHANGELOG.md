@@ -43,3 +43,7 @@ All notable changes are documented here.
 - feat: add chart image generation and email attachment
 
 
+### 2022-02-23
+- feat: add Zod validation for all job input and output types
+
+
