@@ -811,3 +811,7 @@ All notable changes are documented here.
 - fix: handle incomplete FastF1 data for cancelled races
 
 
+### 2024-01-01
+- feat: add chart image generation and email attachment
+
+
