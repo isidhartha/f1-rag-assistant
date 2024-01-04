@@ -819,3 +819,7 @@ All notable changes are documented here.
 - docs: add email template customisation guide
 
 
+### 2024-01-04
+- feat: implement top-K context retrieval by cosine similarity
+
+
