@@ -47,3 +47,7 @@ All notable changes are documented here.
 - feat: add Zod validation for all job input and output types
 
 
+### 2022-02-24
+- docs: document all required environment variables
+
+
