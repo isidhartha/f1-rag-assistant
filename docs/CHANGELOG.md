@@ -51,3 +51,7 @@ All notable changes are documented here.
 - docs: document all required environment variables
 
 
+### 2022-02-25
+- feat: add sector allocation breakdown in portfolio report
+
+
