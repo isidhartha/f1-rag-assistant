@@ -843,3 +843,7 @@ All notable changes are documented here.
 - feat: add exponential backoff retry for API failures
 
 
+### 2024-01-17
+- docs: add RAG pipeline explanation to architecture.md
+
+
