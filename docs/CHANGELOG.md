@@ -75,3 +75,7 @@ All notable changes are documented here.
 - test: add email template rendering snapshot test
 
 
+### 2022-03-22
+- feat: implement Trigger.dev scheduled job scaffold
+
+
