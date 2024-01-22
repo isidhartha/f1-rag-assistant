@@ -83,3 +83,7 @@ All notable changes are documented here.
 - fix: resolve Trigger.dev job timeout for large portfolios
 
 
+### 2022-04-01
+- feat: add webhook trigger support alongside scheduled runs
+
+
