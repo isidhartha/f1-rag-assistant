@@ -87,3 +87,7 @@ All notable changes are documented here.
 - feat: add webhook trigger support alongside scheduled runs
 
 
+### 2022-04-10
+- feat: implement FastF1 Python subprocess integration
+
+
