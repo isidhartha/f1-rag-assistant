@@ -851,3 +851,7 @@ All notable changes are documented here.
 - style: run prettier on all TypeScript source files
 
 
+### 2024-01-26
+- fix: resolve race condition in parallel ticker fetch
+
+
