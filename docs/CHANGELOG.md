@@ -855,3 +855,7 @@ All notable changes are documented here.
 - fix: resolve race condition in parallel ticker fetch
 
 
+### 2024-01-28
+- refactor: separate ingest and query into distinct CLI commands
+
+
