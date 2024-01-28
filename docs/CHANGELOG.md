@@ -95,3 +95,7 @@ All notable changes are documented here.
 - docs: document portfolio CSV format with example
 
 
+### 2022-04-15
+- feat: implement top-K context retrieval by cosine similarity
+
+
