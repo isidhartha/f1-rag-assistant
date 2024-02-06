@@ -119,3 +119,7 @@ All notable changes are documented here.
 - feat: add exponential backoff retry for API failures
 
 
+### 2022-05-17
+- refactor: separate data fetching from job orchestration
+
+
