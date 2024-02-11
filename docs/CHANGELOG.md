@@ -859,3 +859,7 @@ All notable changes are documented here.
 - refactor: separate ingest and query into distinct CLI commands
 
 
+### 2024-02-11
+- feat: add Zod validation for all job input and output types
+
+
