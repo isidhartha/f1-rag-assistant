@@ -131,3 +131,7 @@ All notable changes are documented here.
 - feat: add Zod validation for all job input and output types
 
 
+### 2022-05-31
+- chore: update openai package to latest stable
+
+
