@@ -135,3 +135,7 @@ All notable changes are documented here.
 - chore: update openai package to latest stable
 
 
+### 2022-06-05
+- feat: implement performance comparison vs benchmark
+
+
