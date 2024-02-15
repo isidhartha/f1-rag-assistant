@@ -139,3 +139,7 @@ All notable changes are documented here.
 - feat: implement performance comparison vs benchmark
 
 
+### 2022-06-08
+- fix: fix Zod union type validation for optional fields
+
+
