@@ -155,3 +155,7 @@ All notable changes are documented here.
 - fix: handle missing race data for sprint race weekends
 
 
+### 2022-06-15
+- fix: fix OpenAI token limit for long race summaries
+
+
