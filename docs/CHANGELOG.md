@@ -879,3 +879,7 @@ All notable changes are documented here.
 - feat: implement FastF1 Python subprocess integration
 
 
+### 2024-02-24
+- fix: resolve FastF1 subprocess timeout with configurable limit
+
+
