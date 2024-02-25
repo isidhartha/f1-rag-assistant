@@ -163,3 +163,7 @@ All notable changes are documented here.
 - feat: add vector store integration for context retrieval
 
 
+### 2022-06-20
+- perf: implement parallel ticker fetching with Promise.all
+
+
