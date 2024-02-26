@@ -883,3 +883,7 @@ All notable changes are documented here.
 - fix: resolve FastF1 subprocess timeout with configurable limit
 
 
+### 2024-02-26
+- feat: add race data JSON parsing with Zod schema
+
+
