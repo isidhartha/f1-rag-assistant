@@ -171,3 +171,7 @@ All notable changes are documented here.
 - test: add Zod schema validation tests
 
 
+### 2022-06-21
+- docs: add RAG pipeline explanation to architecture.md
+
+
