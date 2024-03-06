@@ -187,3 +187,7 @@ All notable changes are documented here.
 - feat: implement top-K context retrieval by cosine similarity
 
 
+### 2022-07-18
+- fix: fix Zod union type validation for optional fields
+
+
