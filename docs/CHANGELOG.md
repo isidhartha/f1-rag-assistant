@@ -191,3 +191,7 @@ All notable changes are documented here.
 - fix: fix Zod union type validation for optional fields
 
 
+### 2022-07-20
+- fix: resolve FastF1 subprocess timeout with configurable limit
+
+
