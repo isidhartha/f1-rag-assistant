@@ -891,3 +891,7 @@ All notable changes are documented here.
 - test: add mock-based test for OpenAI API call
 
 
+### 2024-03-12
+- feat: add OpenAI GPT-4o integration for content generation
+
+
