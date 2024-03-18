@@ -899,3 +899,7 @@ All notable changes are documented here.
 - refactor: consolidate all API client configuration
 
 
+### 2024-03-18
+- feat: implement RAG document ingestion pipeline
+
+
