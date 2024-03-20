@@ -219,3 +219,7 @@ All notable changes are documented here.
 - style: run prettier on all TypeScript source files
 
 
+### 2022-08-05
+- feat: implement HTML email template with performance tables
+
+
