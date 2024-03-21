@@ -223,3 +223,7 @@ All notable changes are documented here.
 - feat: implement HTML email template with performance tables
 
 
+### 2022-08-05
+- refactor: separate ingest and query into distinct CLI commands
+
+
