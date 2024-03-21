@@ -907,3 +907,7 @@ All notable changes are documented here.
 - feat: add weekly cron schedule via Trigger.dev API
 
 
+### 2024-03-21
+- feat: add race data JSON parsing with Zod schema
+
+
