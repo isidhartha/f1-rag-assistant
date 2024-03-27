@@ -235,3 +235,7 @@ All notable changes are documented here.
 - feat: implement FastF1 Python subprocess integration
 
 
+### 2022-08-10
+- docs: document portfolio CSV format with example
+
+
