@@ -243,3 +243,7 @@ All notable changes are documented here.
 - fix: fix Zod union type validation for optional fields
 
 
+### 2022-08-21
+- feat: add sector allocation breakdown in portfolio report
+
+
