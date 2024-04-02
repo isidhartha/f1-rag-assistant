@@ -247,3 +247,7 @@ All notable changes are documented here.
 - feat: add sector allocation breakdown in portfolio report
 
 
+### 2022-08-24
+- fix: resolve job retry causing duplicate email delivery
+
+
