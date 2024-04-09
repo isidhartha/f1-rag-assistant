@@ -263,3 +263,7 @@ All notable changes are documented here.
 - fix: handle yFinance symbol not found error gracefully
 
 
+### 2022-09-15
+- feat: add Zod validation for all job input and output types
+
+
