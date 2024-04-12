@@ -271,3 +271,7 @@ All notable changes are documented here.
 - docs: add RAG pipeline explanation to architecture.md
 
 
+### 2022-09-26
+- docs: update README with Trigger.dev setup walkthrough
+
+
