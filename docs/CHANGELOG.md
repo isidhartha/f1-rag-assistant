@@ -275,3 +275,7 @@ All notable changes are documented here.
 - docs: update README with Trigger.dev setup walkthrough
 
 
+### 2022-09-29
+- fix: handle cold-start API key validation failure
+
+
