@@ -931,3 +931,7 @@ All notable changes are documented here.
 - fix: fix OpenAI token limit for long race summaries
 
 
+### 2024-04-16
+- docs: add RAG pipeline explanation to architecture.md
+
+
