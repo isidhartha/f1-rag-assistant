@@ -291,3 +291,7 @@ All notable changes are documented here.
 - chore: update openai package to latest stable
 
 
+### 2022-10-31
+- chore: add husky pre-commit hooks for lint and format
+
+
