@@ -299,3 +299,7 @@ All notable changes are documented here.
 - feat: add weekly cron schedule via Trigger.dev API
 
 
+### 2022-11-06
+- fix: resolve HTML entity encoding in email template
+
+
