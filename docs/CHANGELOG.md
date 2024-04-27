@@ -943,3 +943,7 @@ All notable changes are documented here.
 - perf: implement parallel ticker fetching with Promise.all
 
 
+### 2024-04-27
+- feat: implement performance comparison vs benchmark
+
+
