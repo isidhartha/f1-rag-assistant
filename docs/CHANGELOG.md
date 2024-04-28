@@ -307,3 +307,7 @@ All notable changes are documented here.
 - docs: document all required environment variables
 
 
+### 2022-11-16
+- test: add Zod schema validation tests
+
+
