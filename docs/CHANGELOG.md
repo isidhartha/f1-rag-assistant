@@ -311,3 +311,7 @@ All notable changes are documented here.
 - test: add Zod schema validation tests
 
 
+### 2022-11-23
+- fix: resolve race condition in parallel ticker fetch
+
+
