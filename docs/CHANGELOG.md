@@ -319,3 +319,7 @@ All notable changes are documented here.
 - chore: pin trigger.dev packages to stable release
 
 
+### 2022-12-01
+- fix: handle missing race data for sprint race weekends
+
+
