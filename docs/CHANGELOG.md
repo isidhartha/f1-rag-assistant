@@ -331,3 +331,7 @@ All notable changes are documented here.
 - test: add mock-based test for OpenAI API call
 
 
+### 2022-12-09
+- style: fix eslint violations across job handlers
+
+
