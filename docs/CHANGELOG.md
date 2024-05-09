@@ -947,3 +947,7 @@ All notable changes are documented here.
 - feat: implement performance comparison vs benchmark
 
 
+### 2024-05-09
+- feat: implement HTML email template with performance tables
+
+
