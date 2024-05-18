@@ -951,3 +951,7 @@ All notable changes are documented here.
 - feat: implement HTML email template with performance tables
 
 
+### 2024-05-18
+- docs: document all required environment variables
+
+
