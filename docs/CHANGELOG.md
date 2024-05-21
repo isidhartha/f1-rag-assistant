@@ -363,3 +363,7 @@ All notable changes are documented here.
 - feat: add Zod validation for all job input and output types
 
 
+### 2023-01-09
+- docs: document portfolio CSV format with example
+
+
