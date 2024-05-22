@@ -959,3 +959,7 @@ All notable changes are documented here.
 - docs: add RAG pipeline explanation to architecture.md
 
 
+### 2024-05-22
+- feat: add environment variable validation on startup
+
+
