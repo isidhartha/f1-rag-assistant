@@ -967,3 +967,7 @@ All notable changes are documented here.
 - feat: implement HTML email template with performance tables
 
 
+### 2024-05-26
+- perf: reduce HTML email template render time
+
+
