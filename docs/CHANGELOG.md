@@ -971,3 +971,7 @@ All notable changes are documented here.
 - perf: reduce HTML email template render time
 
 
+### 2024-05-27
+- fix: resolve HTML entity encoding in email template
+
+
