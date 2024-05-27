@@ -375,3 +375,7 @@ All notable changes are documented here.
 - feat: implement dry-run mode for testing without email send
 
 
+### 2023-01-23
+- test: add mock-based test for OpenAI API call
+
+
