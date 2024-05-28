@@ -379,3 +379,7 @@ All notable changes are documented here.
 - test: add mock-based test for OpenAI API call
 
 
+### 2023-01-26
+- feat: implement OpenAI embeddings for semantic indexing
+
+
