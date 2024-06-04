@@ -979,3 +979,7 @@ All notable changes are documented here.
 - feat: implement performance comparison vs benchmark
 
 
+### 2024-06-04
+- docs: add RAG pipeline explanation to architecture.md
+
+
