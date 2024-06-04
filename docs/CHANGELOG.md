@@ -975,3 +975,7 @@ All notable changes are documented here.
 - fix: resolve HTML entity encoding in email template
 
 
+### 2024-06-04
+- feat: implement performance comparison vs benchmark
+
+
