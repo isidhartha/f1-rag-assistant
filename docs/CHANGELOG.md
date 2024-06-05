@@ -983,3 +983,7 @@ All notable changes are documented here.
 - docs: add RAG pipeline explanation to architecture.md
 
 
+### 2024-06-05
+- chore: configure tsconfig strict mode
+
+
