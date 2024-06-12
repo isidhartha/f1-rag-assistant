@@ -415,3 +415,7 @@ All notable changes are documented here.
 - feat: implement structured race summary prompt template
 
 
+### 2023-03-27
+- feat: add webhook trigger support alongside scheduled runs
+
+
