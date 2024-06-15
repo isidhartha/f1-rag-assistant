@@ -999,3 +999,7 @@ All notable changes are documented here.
 - refactor: consolidate all API client configuration
 
 
+### 2024-06-15
+- fix: resolve race condition in parallel ticker fetch
+
+
