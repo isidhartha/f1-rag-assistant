@@ -419,3 +419,7 @@ All notable changes are documented here.
 - feat: add webhook trigger support alongside scheduled runs
 
 
+### 2023-03-27
+- docs: update docs/API.md with job input and output schema
+
+
