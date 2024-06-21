@@ -427,3 +427,7 @@ All notable changes are documented here.
 - style: run prettier on all TypeScript source files
 
 
+### 2023-03-31
+- docs: add troubleshooting guide for common API errors
+
+
