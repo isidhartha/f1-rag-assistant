@@ -431,3 +431,7 @@ All notable changes are documented here.
 - docs: add troubleshooting guide for common API errors
 
 
+### 2023-04-02
+- feat: implement structured JSON logging for all operations
+
+
