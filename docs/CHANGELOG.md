@@ -439,3 +439,7 @@ All notable changes are documented here.
 - chore: update openai package to latest stable
 
 
+### 2023-04-06
+- docs: add email template customisation guide
+
+
