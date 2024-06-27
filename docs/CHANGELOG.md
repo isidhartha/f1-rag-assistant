@@ -443,3 +443,7 @@ All notable changes are documented here.
 - docs: add email template customisation guide
 
 
+### 2023-04-10
+- feat: implement RAG document ingestion pipeline
+
+
