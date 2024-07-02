@@ -451,3 +451,7 @@ All notable changes are documented here.
 - docs: add RAG pipeline explanation to architecture.md
 
 
+### 2023-04-16
+- fix: resolve Trigger.dev job timeout for large portfolios
+
+
