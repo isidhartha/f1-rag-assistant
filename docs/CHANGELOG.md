@@ -455,3 +455,7 @@ All notable changes are documented here.
 - fix: resolve Trigger.dev job timeout for large portfolios
 
 
+### 2023-04-18
+- feat: add configurable text chunking with overlap
+
+
