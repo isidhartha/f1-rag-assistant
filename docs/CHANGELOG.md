@@ -1011,3 +1011,7 @@ All notable changes are documented here.
 - refactor: extract HTML email template to separate module
 
 
+### 2024-07-04
+- feat: add Zod validation for all job input and output types
+
+
