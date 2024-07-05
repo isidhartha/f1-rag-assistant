@@ -463,3 +463,7 @@ All notable changes are documented here.
 - fix: handle yFinance symbol not found error gracefully
 
 
+### 2023-04-30
+- fix: resolve job retry causing duplicate email delivery
+
+
