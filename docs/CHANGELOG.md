@@ -1023,3 +1023,7 @@ All notable changes are documented here.
 - chore: update TypeScript to 5.4
 
 
+### 2024-07-10
+- style: fix eslint violations across job handlers
+
+
