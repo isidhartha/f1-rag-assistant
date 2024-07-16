@@ -1027,3 +1027,7 @@ All notable changes are documented here.
 - style: fix eslint violations across job handlers
 
 
+### 2024-07-16
+- refactor: extract chunking logic into reusable utility
+
+
