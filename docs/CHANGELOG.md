@@ -1031,3 +1031,7 @@ All notable changes are documented here.
 - refactor: extract chunking logic into reusable utility
 
 
+### 2024-07-18
+- feat: implement FastF1 Python subprocess integration
+
+
