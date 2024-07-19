@@ -1035,3 +1035,7 @@ All notable changes are documented here.
 - feat: implement FastF1 Python subprocess integration
 
 
+### 2024-07-19
+- feat: implement OpenAI embeddings for semantic indexing
+
+
