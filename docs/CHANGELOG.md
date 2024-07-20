@@ -1039,3 +1039,7 @@ All notable changes are documented here.
 - feat: implement OpenAI embeddings for semantic indexing
 
 
+### 2024-07-20
+- refactor: move Zod schemas to dedicated types.ts file
+
+
