@@ -1043,3 +1043,7 @@ All notable changes are documented here.
 - refactor: move Zod schemas to dedicated types.ts file
 
 
+### 2024-07-21
+- feat: add OpenAI GPT-4o integration for content generation
+
+
