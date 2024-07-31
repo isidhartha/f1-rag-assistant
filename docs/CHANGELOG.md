@@ -483,3 +483,7 @@ All notable changes are documented here.
 - docs: add troubleshooting guide for common API errors
 
 
+### 2023-05-15
+- refactor: extract all prompt templates to constants file
+
+
