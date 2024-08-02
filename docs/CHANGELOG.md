@@ -487,3 +487,7 @@ All notable changes are documented here.
 - refactor: extract all prompt templates to constants file
 
 
+### 2023-05-16
+- style: run prettier on all TypeScript source files
+
+
