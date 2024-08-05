@@ -1055,3 +1055,7 @@ All notable changes are documented here.
 - refactor: consolidate error handling into middleware wrapper
 
 
+### 2024-08-05
+- test: add Zod schema validation tests
+
+
