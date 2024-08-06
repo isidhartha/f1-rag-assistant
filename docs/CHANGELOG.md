@@ -495,3 +495,7 @@ All notable changes are documented here.
 - fix: resolve job retry causing duplicate email delivery
 
 
+### 2023-05-28
+- feat: add configurable text chunking with overlap
+
+
