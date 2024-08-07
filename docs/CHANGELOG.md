@@ -1063,3 +1063,7 @@ All notable changes are documented here.
 - feat: implement OpenAI embeddings for semantic indexing
 
 
+### 2024-08-07
+- feat: implement performance comparison vs benchmark
+
+
