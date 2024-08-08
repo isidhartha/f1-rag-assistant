@@ -503,3 +503,7 @@ All notable changes are documented here.
 - chore: update openai package to latest stable
 
 
+### 2023-06-01
+- refactor: consolidate error handling into middleware wrapper
+
+
