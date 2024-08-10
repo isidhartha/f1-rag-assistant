@@ -507,3 +507,7 @@ All notable changes are documented here.
 - refactor: consolidate error handling into middleware wrapper
 
 
+### 2023-06-06
+- perf: cache embeddings for repeated identical queries
+
+
