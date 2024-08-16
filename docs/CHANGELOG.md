@@ -1067,3 +1067,7 @@ All notable changes are documented here.
 - feat: implement performance comparison vs benchmark
 
 
+### 2024-08-16
+- chore: update TypeScript to 5.4
+
+
