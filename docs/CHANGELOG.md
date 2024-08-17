@@ -1071,3 +1071,7 @@ All notable changes are documented here.
 - chore: update TypeScript to 5.4
 
 
+### 2024-08-17
+- chore: configure tsconfig strict mode
+
+
