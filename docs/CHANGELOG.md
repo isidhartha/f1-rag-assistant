@@ -523,3 +523,7 @@ All notable changes are documented here.
 - feat: implement OpenAI embeddings for semantic indexing
 
 
+### 2023-06-15
+- feat: implement structured race summary prompt template
+
+
