@@ -527,3 +527,7 @@ All notable changes are documented here.
 - feat: implement structured race summary prompt template
 
 
+### 2023-06-16
+- docs: add email template customisation guide
+
+
