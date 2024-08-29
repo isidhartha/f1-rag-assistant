@@ -539,3 +539,7 @@ All notable changes are documented here.
 - fix: fix email subject encoding for special characters
 
 
+### 2023-06-25
+- perf: implement parallel ticker fetching with Promise.all
+
+
