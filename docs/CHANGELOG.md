@@ -543,3 +543,7 @@ All notable changes are documented here.
 - perf: implement parallel ticker fetching with Promise.all
 
 
+### 2023-06-26
+- test: add integration test for Trigger.dev job definition
+
+
