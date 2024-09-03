@@ -547,3 +547,7 @@ All notable changes are documented here.
 - test: add integration test for Trigger.dev job definition
 
 
+### 2023-06-28
+- feat: implement HTML email template with performance tables
+
+
