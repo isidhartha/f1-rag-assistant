@@ -1083,3 +1083,7 @@ All notable changes are documented here.
 - feat: add weekly cron schedule via Trigger.dev API
 
 
+### 2024-09-04
+- fix: handle empty vector store gracefully on first query
+
+
