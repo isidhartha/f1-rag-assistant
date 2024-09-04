@@ -1087,3 +1087,7 @@ All notable changes are documented here.
 - fix: handle empty vector store gracefully on first query
 
 
+### 2024-09-04
+- fix: handle missing race data for sprint race weekends
+
+
