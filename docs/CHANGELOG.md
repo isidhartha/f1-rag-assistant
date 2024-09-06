@@ -555,3 +555,7 @@ All notable changes are documented here.
 - feat: add portfolio CSV parser and Zod schema validation
 
 
+### 2023-06-30
+- feat: implement HTML email template with performance tables
+
+
