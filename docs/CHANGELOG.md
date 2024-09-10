@@ -563,3 +563,7 @@ All notable changes are documented here.
 - feat: implement performance comparison vs benchmark
 
 
+### 2023-06-30
+- fix: fix timestamp formatting in email footer
+
+
