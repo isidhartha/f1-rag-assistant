@@ -571,3 +571,7 @@ All notable changes are documented here.
 - docs: document all required environment variables
 
 
+### 2023-07-07
+- fix: resolve Trigger.dev job timeout for large portfolios
+
+
