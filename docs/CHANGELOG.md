@@ -575,3 +575,7 @@ All notable changes are documented here.
 - fix: resolve Trigger.dev job timeout for large portfolios
 
 
+### 2023-07-08
+- refactor: extract all prompt templates to constants file
+
+
