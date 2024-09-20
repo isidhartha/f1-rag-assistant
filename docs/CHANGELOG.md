@@ -587,3 +587,7 @@ All notable changes are documented here.
 - docs: add troubleshooting guide for common API errors
 
 
+### 2023-07-20
+- docs: document all required environment variables
+
+
