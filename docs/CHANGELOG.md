@@ -591,3 +591,7 @@ All notable changes are documented here.
 - docs: document all required environment variables
 
 
+### 2023-07-20
+- feat: add webhook trigger support alongside scheduled runs
+
+
