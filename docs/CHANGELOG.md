@@ -595,3 +595,7 @@ All notable changes are documented here.
 - feat: add webhook trigger support alongside scheduled runs
 
 
+### 2023-07-21
+- refactor: separate ingest and query into distinct CLI commands
+
+
