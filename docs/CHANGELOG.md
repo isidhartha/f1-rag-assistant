@@ -599,3 +599,7 @@ All notable changes are documented here.
 - refactor: separate ingest and query into distinct CLI commands
 
 
+### 2023-07-25
+- feat: implement yfin.dev price fetch per ticker symbol
+
+
