@@ -611,3 +611,7 @@ All notable changes are documented here.
 - perf: reduce HTML email template render time
 
 
+### 2023-08-07
+- fix: handle cold-start API key validation failure
+
+
