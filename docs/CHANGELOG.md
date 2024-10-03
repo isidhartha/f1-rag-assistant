@@ -619,3 +619,7 @@ All notable changes are documented here.
 - test: add Zod schema validation tests
 
 
+### 2023-08-17
+- chore: pin trigger.dev packages to stable release
+
+
