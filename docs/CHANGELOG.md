@@ -623,3 +623,7 @@ All notable changes are documented here.
 - chore: pin trigger.dev packages to stable release
 
 
+### 2023-08-17
+- feat: implement structured race summary prompt template
+
+
