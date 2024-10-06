@@ -1123,3 +1123,7 @@ All notable changes are documented here.
 - fix: fix email subject encoding for special characters
 
 
+### 2024-10-06
+- feat: add configurable text chunking with overlap
+
+
