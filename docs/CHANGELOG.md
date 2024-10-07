@@ -627,3 +627,7 @@ All notable changes are documented here.
 - feat: implement structured race summary prompt template
 
 
+### 2023-08-20
+- docs: update docs/API.md with job input and output schema
+
+
