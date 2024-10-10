@@ -635,3 +635,7 @@ All notable changes are documented here.
 - feat: implement FastF1 Python subprocess integration
 
 
+### 2023-08-23
+- feat: implement performance comparison vs benchmark
+
+
