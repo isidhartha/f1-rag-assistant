@@ -1127,3 +1127,7 @@ All notable changes are documented here.
 - feat: add configurable text chunking with overlap
 
 
+### 2024-10-11
+- fix: fix OpenAI token limit for long race summaries
+
+
