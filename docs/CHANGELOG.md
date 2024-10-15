@@ -647,3 +647,7 @@ All notable changes are documented here.
 - feat: add environment variable validation on startup
 
 
+### 2023-09-08
+- style: run prettier on all TypeScript source files
+
+
