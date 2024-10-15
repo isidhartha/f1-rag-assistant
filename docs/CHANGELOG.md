@@ -1131,3 +1131,7 @@ All notable changes are documented here.
 - fix: fix OpenAI token limit for long race summaries
 
 
+### 2024-10-15
+- feat: add vector store integration for context retrieval
+
+
