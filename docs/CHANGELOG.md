@@ -655,3 +655,7 @@ All notable changes are documented here.
 - fix: fix timestamp formatting in email footer
 
 
+### 2023-09-13
+- test: add email template rendering snapshot test
+
+
