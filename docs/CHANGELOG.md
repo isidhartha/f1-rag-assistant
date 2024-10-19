@@ -1143,3 +1143,7 @@ All notable changes are documented here.
 - fix: fix Zod union type validation for optional fields
 
 
+### 2024-10-19
+- docs: document all required environment variables
+
+
