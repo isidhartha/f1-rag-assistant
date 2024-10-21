@@ -1147,3 +1147,7 @@ All notable changes are documented here.
 - docs: document all required environment variables
 
 
+### 2024-10-21
+- feat: add portfolio CSV parser and Zod schema validation
+
+
