@@ -663,3 +663,7 @@ All notable changes are documented here.
 - perf: reduce HTML email template render time
 
 
+### 2023-09-21
+- test: add mock-based test for OpenAI API call
+
+
