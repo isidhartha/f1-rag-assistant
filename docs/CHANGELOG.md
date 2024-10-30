@@ -679,3 +679,7 @@ All notable changes are documented here.
 - test: add integration test for Trigger.dev job definition
 
 
+### 2023-10-04
+- fix: resolve race condition in parallel ticker fetch
+
+
