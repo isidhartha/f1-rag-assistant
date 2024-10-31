@@ -683,3 +683,7 @@ All notable changes are documented here.
 - fix: resolve race condition in parallel ticker fetch
 
 
+### 2023-10-06
+- feat: add environment variable validation on startup
+
+
