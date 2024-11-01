@@ -687,3 +687,7 @@ All notable changes are documented here.
 - feat: add environment variable validation on startup
 
 
+### 2023-10-09
+- feat: implement Resend email dispatch with HTML template
+
+
