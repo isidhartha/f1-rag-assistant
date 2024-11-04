@@ -691,3 +691,7 @@ All notable changes are documented here.
 - feat: implement Resend email dispatch with HTML template
 
 
+### 2023-10-13
+- refactor: separate data fetching from job orchestration
+
+
