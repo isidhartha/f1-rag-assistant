@@ -1171,3 +1171,7 @@ All notable changes are documented here.
 - feat: add portfolio CSV parser and Zod schema validation
 
 
+### 2024-11-05
+- feat: add Zod validation for all job input and output types
+
+
