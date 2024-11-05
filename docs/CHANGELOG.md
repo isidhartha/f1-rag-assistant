@@ -1179,3 +1179,7 @@ All notable changes are documented here.
 - feat: add environment variable validation on startup
 
 
+### 2024-11-05
+- style: fix eslint violations across job handlers
+
+
