@@ -695,3 +695,7 @@ All notable changes are documented here.
 - refactor: separate data fetching from job orchestration
 
 
+### 2023-10-15
+- refactor: consolidate error handling into middleware wrapper
+
+
