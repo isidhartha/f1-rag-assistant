@@ -703,3 +703,7 @@ All notable changes are documented here.
 - feat: add webhook trigger support alongside scheduled runs
 
 
+### 2023-10-25
+- fix: handle missing race data for sprint race weekends
+
+
