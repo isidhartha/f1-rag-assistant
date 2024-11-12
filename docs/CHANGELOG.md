@@ -711,3 +711,7 @@ All notable changes are documented here.
 - perf: implement parallel ticker fetching with Promise.all
 
 
+### 2023-10-29
+- docs: document all required environment variables
+
+
