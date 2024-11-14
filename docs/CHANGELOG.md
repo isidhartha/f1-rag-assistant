@@ -719,3 +719,7 @@ All notable changes are documented here.
 - test: add Zod schema validation tests
 
 
+### 2023-11-06
+- feat: add sector allocation breakdown in portfolio report
+
+
