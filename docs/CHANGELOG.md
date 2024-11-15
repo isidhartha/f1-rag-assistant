@@ -723,3 +723,7 @@ All notable changes are documented here.
 - feat: add sector allocation breakdown in portfolio report
 
 
+### 2023-11-11
+- chore: pin trigger.dev packages to stable release
+
+
