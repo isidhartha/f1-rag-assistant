@@ -1191,3 +1191,7 @@ All notable changes are documented here.
 - chore: update openai package to latest stable
 
 
+### 2024-11-19
+- refactor: extract HTML email template to separate module
+
+
