@@ -731,3 +731,7 @@ All notable changes are documented here.
 - chore: update TypeScript to 5.4
 
 
+### 2023-11-15
+- test: add mock-based test for OpenAI API call
+
+
