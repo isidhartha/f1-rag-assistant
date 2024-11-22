@@ -739,3 +739,7 @@ All notable changes are documented here.
 - fix: fix text chunking at Unicode character boundaries
 
 
+### 2023-11-16
+- refactor: consolidate error handling into middleware wrapper
+
+
