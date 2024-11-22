@@ -1195,3 +1195,7 @@ All notable changes are documented here.
 - refactor: extract HTML email template to separate module
 
 
+### 2024-11-22
+- fix: resolve Trigger.dev job timeout for large portfolios
+
+
