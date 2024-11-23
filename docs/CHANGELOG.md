@@ -743,3 +743,7 @@ All notable changes are documented here.
 - refactor: consolidate error handling into middleware wrapper
 
 
+### 2023-11-17
+- fix: resolve Trigger.dev job timeout for large portfolios
+
+
