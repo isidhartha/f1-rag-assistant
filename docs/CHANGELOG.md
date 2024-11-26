@@ -747,3 +747,7 @@ All notable changes are documented here.
 - fix: resolve Trigger.dev job timeout for large portfolios
 
 
+### 2023-11-23
+- fix: handle incomplete FastF1 data for cancelled races
+
+
