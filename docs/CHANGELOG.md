@@ -1199,3 +1199,7 @@ All notable changes are documented here.
 - fix: resolve Trigger.dev job timeout for large portfolios
 
 
+### 2024-11-26
+- fix: fix timestamp formatting in email footer
+
+
