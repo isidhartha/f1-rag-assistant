@@ -751,3 +751,7 @@ All notable changes are documented here.
 - fix: handle incomplete FastF1 data for cancelled races
 
 
+### 2023-11-23
+- docs: update README with Trigger.dev setup walkthrough
+
+
