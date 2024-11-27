@@ -1207,3 +1207,7 @@ All notable changes are documented here.
 - perf: reduce HTML email template render time
 
 
+### 2024-11-27
+- fix: handle empty vector store gracefully on first query
+
+
