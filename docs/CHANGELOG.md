@@ -759,3 +759,7 @@ All notable changes are documented here.
 - feat: implement top-K context retrieval by cosine similarity
 
 
+### 2023-12-03
+- chore: update openai package to latest stable
+
+
