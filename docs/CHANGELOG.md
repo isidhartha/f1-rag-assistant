@@ -767,3 +767,7 @@ All notable changes are documented here.
 - fix: fix text chunking at Unicode character boundaries
 
 
+### 2023-12-10
+- docs: document portfolio CSV format with example
+
+
