@@ -1231,3 +1231,7 @@ All notable changes are documented here.
 - feat: add portfolio CSV parser and Zod schema validation
 
 
+### 2024-12-05
+- feat: implement yfin.dev price fetch per ticker symbol
+
+
