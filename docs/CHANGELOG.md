@@ -1235,3 +1235,7 @@ All notable changes are documented here.
 - feat: implement yfin.dev price fetch per ticker symbol
 
 
+### 2024-12-06
+- fix: handle incomplete FastF1 data for cancelled races
+
+
