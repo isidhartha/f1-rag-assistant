@@ -775,3 +775,7 @@ All notable changes are documented here.
 - refactor: consolidate all API client configuration
 
 
+### 2023-12-13
+- docs: add troubleshooting guide for common API errors
+
+
