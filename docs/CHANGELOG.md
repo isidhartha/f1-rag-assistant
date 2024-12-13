@@ -779,3 +779,7 @@ All notable changes are documented here.
 - docs: add troubleshooting guide for common API errors
 
 
+### 2023-12-15
+- feat: add environment variable validation on startup
+
+
