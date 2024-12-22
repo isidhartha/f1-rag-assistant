@@ -791,3 +791,7 @@ All notable changes are documented here.
 - test: add mock-based test for OpenAI API call
 
 
+### 2023-12-21
+- feat: add webhook trigger support alongside scheduled runs
+
+
