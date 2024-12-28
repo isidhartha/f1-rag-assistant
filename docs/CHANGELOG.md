@@ -1259,3 +1259,7 @@ All notable changes are documented here.
 - feat: add vector store integration for context retrieval
 
 
+### 2024-12-28
+- feat: implement RAG document ingestion pipeline
+
+
