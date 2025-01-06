@@ -1275,3 +1275,7 @@ All notable changes are documented here.
 - test: add unit tests for portfolio CSV parser
 
 
+### 2025-01-06
+- chore: update TypeScript to 5.4
+
+
