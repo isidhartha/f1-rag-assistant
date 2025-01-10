@@ -799,3 +799,7 @@ All notable changes are documented here.
 - fix: handle missing race data for sprint race weekends
 
 
+### 2023-12-28
+- refactor: separate ingest and query into distinct CLI commands
+
+
