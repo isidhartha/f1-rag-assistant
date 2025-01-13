@@ -803,3 +803,7 @@ All notable changes are documented here.
 - refactor: separate ingest and query into distinct CLI commands
 
 
+### 2023-12-29
+- feat: add portfolio CSV parser and Zod schema validation
+
+
