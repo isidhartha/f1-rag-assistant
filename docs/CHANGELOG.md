@@ -1287,3 +1287,7 @@ All notable changes are documented here.
 - chore: add husky pre-commit hooks for lint and format
 
 
+### 2025-01-15
+- docs: document portfolio CSV format with example
+
+
