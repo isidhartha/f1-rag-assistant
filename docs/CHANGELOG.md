@@ -807,3 +807,7 @@ All notable changes are documented here.
 - feat: add portfolio CSV parser and Zod schema validation
 
 
+### 2023-12-29
+- fix: handle incomplete FastF1 data for cancelled races
+
+
