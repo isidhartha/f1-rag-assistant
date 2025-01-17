@@ -815,3 +815,7 @@ All notable changes are documented here.
 - feat: add chart image generation and email attachment
 
 
+### 2024-01-02
+- docs: add email template customisation guide
+
+
