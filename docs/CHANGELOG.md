@@ -1303,3 +1303,7 @@ All notable changes are documented here.
 - chore: update TypeScript to 5.4
 
 
+### 2025-01-19
+- refactor: separate ingest and query into distinct CLI commands
+
+
