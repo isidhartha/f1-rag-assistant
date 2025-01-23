@@ -827,3 +827,7 @@ All notable changes are documented here.
 - docs: update README with Trigger.dev setup walkthrough
 
 
+### 2024-01-08
+- perf: cache embeddings for repeated identical queries
+
+
