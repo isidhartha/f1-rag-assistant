@@ -831,3 +831,7 @@ All notable changes are documented here.
 - perf: cache embeddings for repeated identical queries
 
 
+### 2024-01-08
+- fix: resolve FastF1 subprocess timeout with configurable limit
+
+
