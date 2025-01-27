@@ -835,3 +835,7 @@ All notable changes are documented here.
 - fix: resolve FastF1 subprocess timeout with configurable limit
 
 
+### 2024-01-09
+- feat: implement Trigger.dev scheduled job scaffold
+
+
