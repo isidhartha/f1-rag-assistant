@@ -839,3 +839,7 @@ All notable changes are documented here.
 - feat: implement Trigger.dev scheduled job scaffold
 
 
+### 2024-01-11
+- feat: add exponential backoff retry for API failures
+
+
