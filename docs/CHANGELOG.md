@@ -847,3 +847,7 @@ All notable changes are documented here.
 - docs: add RAG pipeline explanation to architecture.md
 
 
+### 2024-01-24
+- style: run prettier on all TypeScript source files
+
+
