@@ -1311,3 +1311,7 @@ All notable changes are documented here.
 - feat: add Zod validation for all job input and output types
 
 
+### 2025-01-31
+- refactor: extract all prompt templates to constants file
+
+
