@@ -863,3 +863,7 @@ All notable changes are documented here.
 - feat: add Zod validation for all job input and output types
 
 
+### 2024-02-13
+- feat: implement yfin.dev price fetch per ticker symbol
+
+
