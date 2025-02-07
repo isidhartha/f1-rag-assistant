@@ -1327,3 +1327,7 @@ All notable changes are documented here.
 - docs: update docs/API.md with job input and output schema
 
 
+### 2025-02-07
+- feat: add portfolio CSV parser and Zod schema validation
+
+
