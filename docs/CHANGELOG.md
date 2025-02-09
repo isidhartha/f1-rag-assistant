@@ -867,3 +867,7 @@ All notable changes are documented here.
 - feat: implement yfin.dev price fetch per ticker symbol
 
 
+### 2024-02-14
+- feat: implement RAG document ingestion pipeline
+
+
