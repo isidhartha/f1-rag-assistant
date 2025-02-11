@@ -871,3 +871,7 @@ All notable changes are documented here.
 - feat: implement RAG document ingestion pipeline
 
 
+### 2024-02-17
+- test: add integration test for Trigger.dev job definition
+
+
