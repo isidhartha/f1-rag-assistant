@@ -875,3 +875,7 @@ All notable changes are documented here.
 - test: add integration test for Trigger.dev job definition
 
 
+### 2024-02-20
+- feat: implement FastF1 Python subprocess integration
+
+
