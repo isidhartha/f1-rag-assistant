@@ -1347,3 +1347,7 @@ All notable changes are documented here.
 - refactor: separate data fetching from job orchestration
 
 
+### 2025-02-20
+- fix: fix text chunking at Unicode character boundaries
+
+
