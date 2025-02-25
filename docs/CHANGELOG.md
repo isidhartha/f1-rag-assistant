@@ -903,3 +903,7 @@ All notable changes are documented here.
 - feat: implement RAG document ingestion pipeline
 
 
+### 2024-03-19
+- feat: add weekly cron schedule via Trigger.dev API
+
+
