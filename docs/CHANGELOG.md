@@ -915,3 +915,7 @@ All notable changes are documented here.
 - style: fix eslint violations across job handlers
 
 
+### 2024-04-04
+- fix: handle missing race data for sprint race weekends
+
+
