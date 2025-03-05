@@ -919,3 +919,7 @@ All notable changes are documented here.
 - fix: handle missing race data for sprint race weekends
 
 
+### 2024-04-05
+- feat: add vector store integration for context retrieval
+
+
