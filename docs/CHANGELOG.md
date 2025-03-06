@@ -923,3 +923,7 @@ All notable changes are documented here.
 - feat: add vector store integration for context retrieval
 
 
+### 2024-04-05
+- fix: resolve FastF1 subprocess timeout with configurable limit
+
+
