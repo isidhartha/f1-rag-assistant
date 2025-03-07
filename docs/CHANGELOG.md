@@ -927,3 +927,7 @@ All notable changes are documented here.
 - fix: resolve FastF1 subprocess timeout with configurable limit
 
 
+### 2024-04-07
+- fix: fix OpenAI token limit for long race summaries
+
+
