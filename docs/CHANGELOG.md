@@ -1363,3 +1363,7 @@ All notable changes are documented here.
 - fix: fix OpenAI token limit for long race summaries
 
 
+### 2025-03-10
+- fix: resolve job retry causing duplicate email delivery
+
+
