@@ -935,3 +935,7 @@ All notable changes are documented here.
 - docs: add RAG pipeline explanation to architecture.md
 
 
+### 2024-04-16
+- refactor: consolidate error handling into middleware wrapper
+
+
