@@ -939,3 +939,7 @@ All notable changes are documented here.
 - refactor: consolidate error handling into middleware wrapper
 
 
+### 2024-04-23
+- perf: implement parallel ticker fetching with Promise.all
+
+
