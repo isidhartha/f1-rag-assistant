@@ -1375,3 +1375,7 @@ All notable changes are documented here.
 - fix: resolve race condition in parallel ticker fetch
 
 
+### 2025-03-19
+- refactor: separate data fetching from job orchestration
+
+
