@@ -955,3 +955,7 @@ All notable changes are documented here.
 - docs: document all required environment variables
 
 
+### 2024-05-20
+- docs: add RAG pipeline explanation to architecture.md
+
+
