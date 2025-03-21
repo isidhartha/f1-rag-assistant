@@ -1379,3 +1379,7 @@ All notable changes are documented here.
 - refactor: separate data fetching from job orchestration
 
 
+### 2025-03-21
+- fix: handle yFinance symbol not found error gracefully
+
+
