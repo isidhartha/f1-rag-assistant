@@ -963,3 +963,7 @@ All notable changes are documented here.
 - feat: add environment variable validation on startup
 
 
+### 2024-05-23
+- feat: implement HTML email template with performance tables
+
+
