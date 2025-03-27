@@ -1387,3 +1387,7 @@ All notable changes are documented here.
 - refactor: consolidate error handling into middleware wrapper
 
 
+### 2025-03-27
+- fix: handle empty vector store gracefully on first query
+
+
