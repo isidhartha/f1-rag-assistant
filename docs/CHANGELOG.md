@@ -987,3 +987,7 @@ All notable changes are documented here.
 - chore: configure tsconfig strict mode
 
 
+### 2024-06-06
+- test: add email template rendering snapshot test
+
+
