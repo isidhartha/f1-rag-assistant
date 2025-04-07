@@ -991,3 +991,7 @@ All notable changes are documented here.
 - test: add email template rendering snapshot test
 
 
+### 2024-06-06
+- fix: handle missing race data for sprint race weekends
+
+
