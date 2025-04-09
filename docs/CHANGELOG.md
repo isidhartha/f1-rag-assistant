@@ -1407,3 +1407,7 @@ All notable changes are documented here.
 - chore: update openai package to latest stable
 
 
+### 2025-04-09
+- perf: reduce HTML email template render time
+
+
