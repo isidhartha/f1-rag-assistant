@@ -1403,3 +1403,7 @@ All notable changes are documented here.
 - feat: add portfolio CSV parser and Zod schema validation
 
 
+### 2025-04-09
+- chore: update openai package to latest stable
+
+
