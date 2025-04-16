@@ -1015,3 +1015,7 @@ All notable changes are documented here.
 - feat: add Zod validation for all job input and output types
 
 
+### 2024-07-08
+- refactor: move Zod schemas to dedicated types.ts file
+
+
