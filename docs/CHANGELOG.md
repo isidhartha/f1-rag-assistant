@@ -1019,3 +1019,7 @@ All notable changes are documented here.
 - refactor: move Zod schemas to dedicated types.ts file
 
 
+### 2024-07-09
+- chore: update TypeScript to 5.4
+
+
