@@ -1411,3 +1411,7 @@ All notable changes are documented here.
 - perf: reduce HTML email template render time
 
 
+### 2025-04-18
+- refactor: separate ingest and query into distinct CLI commands
+
+
