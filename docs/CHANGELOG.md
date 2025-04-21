@@ -1419,3 +1419,7 @@ All notable changes are documented here.
 - fix: fix email subject encoding for special characters
 
 
+### 2025-04-21
+- feat: add webhook trigger support alongside scheduled runs
+
+
