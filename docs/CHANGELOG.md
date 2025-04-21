@@ -1415,3 +1415,7 @@ All notable changes are documented here.
 - refactor: separate ingest and query into distinct CLI commands
 
 
+### 2025-04-21
+- fix: fix email subject encoding for special characters
+
+
