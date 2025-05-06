@@ -1051,3 +1051,7 @@ All notable changes are documented here.
 - style: run prettier on all TypeScript source files
 
 
+### 2024-07-30
+- refactor: consolidate error handling into middleware wrapper
+
+
