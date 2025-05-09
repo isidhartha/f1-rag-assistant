@@ -1059,3 +1059,7 @@ All notable changes are documented here.
 - test: add Zod schema validation tests
 
 
+### 2024-08-06
+- feat: implement OpenAI embeddings for semantic indexing
+
+
