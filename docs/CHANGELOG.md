@@ -1443,3 +1443,7 @@ All notable changes are documented here.
 - fix: handle cold-start API key validation failure
 
 
+### 2025-05-12
+- refactor: move Zod schemas to dedicated types.ts file
+
+
