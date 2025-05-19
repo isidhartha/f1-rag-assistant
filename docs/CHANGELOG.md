@@ -1079,3 +1079,7 @@ All notable changes are documented here.
 - fix: fix timestamp formatting in email footer
 
 
+### 2024-09-02
+- feat: add weekly cron schedule via Trigger.dev API
+
+
