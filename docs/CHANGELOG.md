@@ -1455,3 +1455,7 @@ All notable changes are documented here.
 - chore: update openai package to latest stable
 
 
+### 2025-05-22
+- fix: handle empty vector store gracefully on first query
+
+
