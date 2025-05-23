@@ -1091,3 +1091,7 @@ All notable changes are documented here.
 - fix: handle missing race data for sprint race weekends
 
 
+### 2024-09-09
+- chore: add husky pre-commit hooks for lint and format
+
+
