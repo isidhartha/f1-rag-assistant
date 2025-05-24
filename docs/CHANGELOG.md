@@ -1459,3 +1459,7 @@ All notable changes are documented here.
 - fix: handle empty vector store gracefully on first query
 
 
+### 2025-05-24
+- feat: implement Trigger.dev scheduled job scaffold
+
+
