@@ -1095,3 +1095,7 @@ All notable changes are documented here.
 - chore: add husky pre-commit hooks for lint and format
 
 
+### 2024-09-14
+- refactor: separate data fetching from job orchestration
+
+
