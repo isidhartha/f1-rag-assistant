@@ -1099,3 +1099,7 @@ All notable changes are documented here.
 - refactor: separate data fetching from job orchestration
 
 
+### 2024-09-28
+- feat: add GPT-4o answer generation with source citations
+
+
