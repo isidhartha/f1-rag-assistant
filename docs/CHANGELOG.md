@@ -1107,3 +1107,7 @@ All notable changes are documented here.
 - docs: document all required environment variables
 
 
+### 2024-09-29
+- refactor: separate data fetching from job orchestration
+
+
