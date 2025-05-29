@@ -1463,3 +1463,7 @@ All notable changes are documented here.
 - feat: implement Trigger.dev scheduled job scaffold
 
 
+### 2025-05-29
+- chore: add husky pre-commit hooks for lint and format
+
+
