@@ -1467,3 +1467,7 @@ All notable changes are documented here.
 - chore: add husky pre-commit hooks for lint and format
 
 
+### 2025-06-01
+- feat: add webhook trigger support alongside scheduled runs
+
+
