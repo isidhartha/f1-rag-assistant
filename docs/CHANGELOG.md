@@ -1115,3 +1115,7 @@ All notable changes are documented here.
 - feat: implement structured JSON logging for all operations
 
 
+### 2024-09-30
+- chore: pin trigger.dev packages to stable release
+
+
