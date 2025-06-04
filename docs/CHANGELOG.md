@@ -1119,3 +1119,7 @@ All notable changes are documented here.
 - chore: pin trigger.dev packages to stable release
 
 
+### 2024-10-04
+- fix: fix email subject encoding for special characters
+
+
