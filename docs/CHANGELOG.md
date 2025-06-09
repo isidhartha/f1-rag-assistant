@@ -1479,3 +1479,7 @@ All notable changes are documented here.
 - fix: handle Resend API rate limiting with retry logic
 
 
+### 2025-06-09
+- fix: handle cold-start API key validation failure
+
+
