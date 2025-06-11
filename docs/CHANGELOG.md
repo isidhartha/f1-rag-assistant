@@ -1487,3 +1487,7 @@ All notable changes are documented here.
 - feat: implement RAG document ingestion pipeline
 
 
+### 2025-06-11
+- perf: reduce HTML email template render time
+
+
