@@ -1491,3 +1491,7 @@ All notable changes are documented here.
 - perf: reduce HTML email template render time
 
 
+### 2025-06-14
+- fix: handle missing race data for sprint race weekends
+
+
