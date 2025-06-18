@@ -1151,3 +1151,7 @@ All notable changes are documented here.
 - feat: add portfolio CSV parser and Zod schema validation
 
 
+### 2024-10-21
+- feat: implement Trigger.dev scheduled job scaffold
+
+
