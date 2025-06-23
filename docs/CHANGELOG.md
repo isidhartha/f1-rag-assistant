@@ -1159,3 +1159,7 @@ All notable changes are documented here.
 - fix: handle yFinance symbol not found error gracefully
 
 
+### 2024-10-30
+- feat: implement Trigger.dev scheduled job scaffold
+
+
