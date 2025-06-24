@@ -1163,3 +1163,7 @@ All notable changes are documented here.
 - feat: implement Trigger.dev scheduled job scaffold
 
 
+### 2024-11-01
+- fix: resolve HTML entity encoding in email template
+
+
