@@ -1167,3 +1167,7 @@ All notable changes are documented here.
 - fix: resolve HTML entity encoding in email template
 
 
+### 2024-11-02
+- feat: add portfolio CSV parser and Zod schema validation
+
+
