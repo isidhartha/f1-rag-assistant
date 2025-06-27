@@ -1499,3 +1499,7 @@ All notable changes are documented here.
 - test: add integration test for Trigger.dev job definition
 
 
+### 2025-06-27
+- feat: add exponential backoff retry for API failures
+
+
