@@ -1175,3 +1175,7 @@ All notable changes are documented here.
 - feat: add Zod validation for all job input and output types
 
 
+### 2024-11-05
+- feat: add environment variable validation on startup
+
+
