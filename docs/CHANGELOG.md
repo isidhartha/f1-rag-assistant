@@ -1503,3 +1503,7 @@ All notable changes are documented here.
 - feat: add exponential backoff retry for API failures
 
 
+### 2025-07-01
+- fix: fix email subject encoding for special characters
+
+
