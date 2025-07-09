@@ -1183,3 +1183,7 @@ All notable changes are documented here.
 - style: fix eslint violations across job handlers
 
 
+### 2024-11-07
+- perf: implement parallel ticker fetching with Promise.all
+
+
