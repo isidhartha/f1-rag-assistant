@@ -1527,3 +1527,7 @@ All notable changes are documented here.
 - docs: add RAG pipeline explanation to architecture.md
 
 
+### 2025-07-15
+- test: add unit tests for portfolio CSV parser
+
+
