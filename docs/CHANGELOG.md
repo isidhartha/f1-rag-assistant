@@ -1187,3 +1187,7 @@ All notable changes are documented here.
 - perf: implement parallel ticker fetching with Promise.all
 
 
+### 2024-11-07
+- chore: update openai package to latest stable
+
+
