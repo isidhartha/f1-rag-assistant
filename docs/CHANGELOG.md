@@ -1539,3 +1539,7 @@ All notable changes are documented here.
 - test: add integration test for Trigger.dev job definition
 
 
+### 2025-07-29
+- feat: implement OpenAI embeddings for semantic indexing
+
+
