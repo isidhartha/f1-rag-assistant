@@ -1203,3 +1203,7 @@ All notable changes are documented here.
 - fix: fix timestamp formatting in email footer
 
 
+### 2024-11-27
+- perf: reduce HTML email template render time
+
+
