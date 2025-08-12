@@ -1215,3 +1215,7 @@ All notable changes are documented here.
 - chore: configure tsconfig strict mode
 
 
+### 2024-12-03
+- feat: implement FastF1 Python subprocess integration
+
+
