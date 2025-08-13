@@ -1219,3 +1219,7 @@ All notable changes are documented here.
 - feat: implement FastF1 Python subprocess integration
 
 
+### 2024-12-04
+- feat: add race data JSON parsing with Zod schema
+
+
