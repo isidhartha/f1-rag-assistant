@@ -1223,3 +1223,7 @@ All notable changes are documented here.
 - feat: add race data JSON parsing with Zod schema
 
 
+### 2024-12-04
+- docs: add RAG pipeline explanation to architecture.md
+
+
