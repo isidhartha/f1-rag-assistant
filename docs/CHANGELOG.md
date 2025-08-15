@@ -1227,3 +1227,7 @@ All notable changes are documented here.
 - docs: add RAG pipeline explanation to architecture.md
 
 
+### 2024-12-05
+- feat: add portfolio CSV parser and Zod schema validation
+
+
