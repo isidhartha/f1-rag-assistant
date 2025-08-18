@@ -1547,3 +1547,7 @@ All notable changes are documented here.
 - fix: handle missing race data for sprint race weekends
 
 
+### 2025-08-18
+- test: add mock-based test for OpenAI API call
+
+
