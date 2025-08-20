@@ -1551,3 +1551,7 @@ All notable changes are documented here.
 - test: add mock-based test for OpenAI API call
 
 
+### 2025-08-20
+- feat: add exponential backoff retry for API failures
+
+
