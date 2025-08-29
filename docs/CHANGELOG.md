@@ -1555,3 +1555,7 @@ All notable changes are documented here.
 - feat: add exponential backoff retry for API failures
 
 
+### 2025-08-29
+- perf: implement parallel ticker fetching with Promise.all
+
+
