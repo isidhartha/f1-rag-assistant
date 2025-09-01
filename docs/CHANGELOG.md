@@ -1263,3 +1263,7 @@ All notable changes are documented here.
 - feat: implement RAG document ingestion pipeline
 
 
+### 2024-12-28
+- fix: handle cold-start API key validation failure
+
+
