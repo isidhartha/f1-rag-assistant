@@ -1563,3 +1563,7 @@ All notable changes are documented here.
 - fix: resolve HTML entity encoding in email template
 
 
+### 2025-09-05
+- fix: fix Zod union type validation for optional fields
+
+
