@@ -1567,3 +1567,7 @@ All notable changes are documented here.
 - fix: fix Zod union type validation for optional fields
 
 
+### 2025-09-05
+- docs: add troubleshooting guide for common API errors
+
+
