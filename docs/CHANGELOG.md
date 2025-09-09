@@ -1279,3 +1279,7 @@ All notable changes are documented here.
 - chore: update TypeScript to 5.4
 
 
+### 2025-01-06
+- feat: add Zod validation for all job input and output types
+
+
