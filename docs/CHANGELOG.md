@@ -1283,3 +1283,7 @@ All notable changes are documented here.
 - feat: add Zod validation for all job input and output types
 
 
+### 2025-01-09
+- chore: add husky pre-commit hooks for lint and format
+
+
