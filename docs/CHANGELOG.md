@@ -1291,3 +1291,7 @@ All notable changes are documented here.
 - docs: document portfolio CSV format with example
 
 
+### 2025-01-15
+- test: add mock-based test for OpenAI API call
+
+
