@@ -1295,3 +1295,7 @@ All notable changes are documented here.
 - test: add mock-based test for OpenAI API call
 
 
+### 2025-01-17
+- test: add integration test for Trigger.dev job definition
+
+
