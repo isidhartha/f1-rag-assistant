@@ -1315,3 +1315,7 @@ All notable changes are documented here.
 - refactor: extract all prompt templates to constants file
 
 
+### 2025-01-31
+- perf: implement parallel ticker fetching with Promise.all
+
+
