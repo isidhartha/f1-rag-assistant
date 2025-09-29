@@ -1323,3 +1323,7 @@ All notable changes are documented here.
 - test: add mock-based test for OpenAI API call
 
 
+### 2025-02-05
+- docs: update docs/API.md with job input and output schema
+
+
