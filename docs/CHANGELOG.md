@@ -1575,3 +1575,7 @@ All notable changes are documented here.
 - chore: configure tsconfig strict mode
 
 
+### 2025-09-30
+- feat: add chart image generation and email attachment
+
+
