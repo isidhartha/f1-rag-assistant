@@ -1331,3 +1331,7 @@ All notable changes are documented here.
 - feat: add portfolio CSV parser and Zod schema validation
 
 
+### 2025-02-07
+- fix: resolve job retry causing duplicate email delivery
+
+
