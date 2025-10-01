@@ -1579,3 +1579,7 @@ All notable changes are documented here.
 - feat: add chart image generation and email attachment
 
 
+### 2025-10-01
+- test: add integration test for Trigger.dev job definition
+
+
