@@ -1343,3 +1343,7 @@ All notable changes are documented here.
 - feat: add GPT-4o answer generation with source citations
 
 
+### 2025-02-18
+- refactor: separate data fetching from job orchestration
+
+
