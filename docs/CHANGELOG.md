@@ -1587,3 +1587,7 @@ All notable changes are documented here.
 - feat: implement structured race summary prompt template
 
 
+### 2025-10-09
+- feat: add configurable text chunking with overlap
+
+
