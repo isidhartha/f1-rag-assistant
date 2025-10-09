@@ -1591,3 +1591,7 @@ All notable changes are documented here.
 - feat: add configurable text chunking with overlap
 
 
+### 2025-10-09
+- feat: add GPT-4o answer generation with source citations
+
+
