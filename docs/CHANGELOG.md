@@ -1351,3 +1351,7 @@ All notable changes are documented here.
 - fix: fix text chunking at Unicode character boundaries
 
 
+### 2025-03-04
+- feat: implement RAG document ingestion pipeline
+
+
