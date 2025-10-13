@@ -1355,3 +1355,7 @@ All notable changes are documented here.
 - feat: implement RAG document ingestion pipeline
 
 
+### 2025-03-07
+- fix: resolve Trigger.dev job timeout for large portfolios
+
+
