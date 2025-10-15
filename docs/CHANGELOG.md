@@ -1359,3 +1359,7 @@ All notable changes are documented here.
 - fix: resolve Trigger.dev job timeout for large portfolios
 
 
+### 2025-03-10
+- fix: fix OpenAI token limit for long race summaries
+
+
