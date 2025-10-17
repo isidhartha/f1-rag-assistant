@@ -1603,3 +1603,7 @@ All notable changes are documented here.
 - fix: handle cold-start API key validation failure
 
 
+### 2025-10-17
+- refactor: move Zod schemas to dedicated types.ts file
+
+
