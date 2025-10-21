@@ -1371,3 +1371,7 @@ All notable changes are documented here.
 - fix: handle incomplete FastF1 data for cancelled races
 
 
+### 2025-03-19
+- fix: resolve race condition in parallel ticker fetch
+
+
