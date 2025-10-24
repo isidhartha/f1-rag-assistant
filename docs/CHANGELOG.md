@@ -1383,3 +1383,7 @@ All notable changes are documented here.
 - fix: handle yFinance symbol not found error gracefully
 
 
+### 2025-03-27
+- refactor: consolidate error handling into middleware wrapper
+
+
