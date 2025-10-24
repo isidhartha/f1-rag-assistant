@@ -1619,3 +1619,7 @@ All notable changes are documented here.
 - test: add Zod schema validation tests
 
 
+### 2025-10-24
+- docs: add troubleshooting guide for common API errors
+
+
