@@ -1623,3 +1623,7 @@ All notable changes are documented here.
 - docs: add troubleshooting guide for common API errors
 
 
+### 2025-10-26
+- fix: fix text chunking at Unicode character boundaries
+
+
