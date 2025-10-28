@@ -1391,3 +1391,7 @@ All notable changes are documented here.
 - fix: handle empty vector store gracefully on first query
 
 
+### 2025-03-28
+- feat: implement HTML email template with performance tables
+
+
