@@ -1631,3 +1631,7 @@ All notable changes are documented here.
 - perf: cache embeddings for repeated identical queries
 
 
+### 2025-10-30
+- fix: handle yFinance symbol not found error gracefully
+
+
