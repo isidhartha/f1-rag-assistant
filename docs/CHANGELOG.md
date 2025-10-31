@@ -1399,3 +1399,7 @@ All notable changes are documented here.
 - test: add email template rendering snapshot test
 
 
+### 2025-04-01
+- feat: add portfolio CSV parser and Zod schema validation
+
+
