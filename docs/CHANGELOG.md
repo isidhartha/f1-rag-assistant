@@ -1643,3 +1643,7 @@ All notable changes are documented here.
 - docs: update docs/API.md with job input and output schema
 
 
+### 2025-11-05
+- perf: cache embeddings for repeated identical queries
+
+
