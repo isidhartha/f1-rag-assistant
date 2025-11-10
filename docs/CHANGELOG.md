@@ -1651,3 +1651,7 @@ All notable changes are documented here.
 - fix: fix Zod union type validation for optional fields
 
 
+### 2025-11-10
+- feat: implement OpenAI embeddings for semantic indexing
+
+
