@@ -1427,3 +1427,7 @@ All notable changes are documented here.
 - chore: pin trigger.dev packages to stable release
 
 
+### 2025-04-25
+- feat: implement yfin.dev price fetch per ticker symbol
+
+
