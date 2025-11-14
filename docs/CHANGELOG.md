@@ -1659,3 +1659,7 @@ All notable changes are documented here.
 - perf: cache embeddings for repeated identical queries
 
 
+### 2025-11-14
+- feat: add OpenAI GPT-4o integration for content generation
+
+
