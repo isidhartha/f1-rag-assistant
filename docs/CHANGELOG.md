@@ -1439,3 +1439,7 @@ All notable changes are documented here.
 - chore: configure tsconfig strict mode
 
 
+### 2025-05-05
+- fix: handle cold-start API key validation failure
+
+
