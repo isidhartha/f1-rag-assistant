@@ -1447,3 +1447,7 @@ All notable changes are documented here.
 - refactor: move Zod schemas to dedicated types.ts file
 
 
+### 2025-05-18
+- chore: add husky pre-commit hooks for lint and format
+
+
