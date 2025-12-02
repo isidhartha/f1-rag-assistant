@@ -1471,3 +1471,7 @@ All notable changes are documented here.
 - feat: add webhook trigger support alongside scheduled runs
 
 
+### 2025-06-03
+- fix: resolve job retry causing duplicate email delivery
+
+
