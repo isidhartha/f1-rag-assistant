@@ -1675,3 +1675,7 @@ All notable changes are documented here.
 - fix: handle yFinance symbol not found error gracefully
 
 
+### 2025-12-02
+- fix: fix OpenAI token limit for long race summaries
+
+
