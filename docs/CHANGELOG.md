@@ -1475,3 +1475,7 @@ All notable changes are documented here.
 - fix: resolve job retry causing duplicate email delivery
 
 
+### 2025-06-04
+- fix: handle Resend API rate limiting with retry logic
+
+
