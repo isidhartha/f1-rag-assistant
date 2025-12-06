@@ -1679,3 +1679,7 @@ All notable changes are documented here.
 - fix: fix OpenAI token limit for long race summaries
 
 
+### 2025-12-06
+- docs: document portfolio CSV format with example
+
+
