@@ -1691,3 +1691,7 @@ All notable changes are documented here.
 - feat: implement dry-run mode for testing without email send
 
 
+### 2025-12-11
+- fix: resolve Trigger.dev job timeout for large portfolios
+
+
