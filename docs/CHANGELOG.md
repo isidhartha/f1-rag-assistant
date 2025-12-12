@@ -1695,3 +1695,7 @@ All notable changes are documented here.
 - fix: resolve Trigger.dev job timeout for large portfolios
 
 
+### 2025-12-12
+- refactor: move Zod schemas to dedicated types.ts file
+
+
