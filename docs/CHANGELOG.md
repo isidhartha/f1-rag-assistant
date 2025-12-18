@@ -1507,3 +1507,7 @@ All notable changes are documented here.
 - fix: fix email subject encoding for special characters
 
 
+### 2025-07-01
+- feat: implement dry-run mode for testing without email send
+
+
