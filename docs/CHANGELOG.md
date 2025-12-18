@@ -1703,3 +1703,7 @@ All notable changes are documented here.
 - docs: document portfolio CSV format with example
 
 
+### 2025-12-18
+- chore: add husky pre-commit hooks for lint and format
+
+
