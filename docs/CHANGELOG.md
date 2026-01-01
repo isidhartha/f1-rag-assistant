@@ -1719,3 +1719,7 @@ All notable changes are documented here.
 - refactor: extract chunking logic into reusable utility
 
 
+### 2026-01-01
+- fix: handle incomplete FastF1 data for cancelled races
+
+
