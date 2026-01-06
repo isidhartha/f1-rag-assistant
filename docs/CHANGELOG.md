@@ -1723,3 +1723,7 @@ All notable changes are documented here.
 - fix: handle incomplete FastF1 data for cancelled races
 
 
+### 2026-01-06
+- fix: handle empty vector store gracefully on first query
+
+
