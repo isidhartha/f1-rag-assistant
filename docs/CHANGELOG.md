@@ -1515,3 +1515,7 @@ All notable changes are documented here.
 - chore: pin trigger.dev packages to stable release
 
 
+### 2025-07-08
+- fix: resolve HTML entity encoding in email template
+
+
