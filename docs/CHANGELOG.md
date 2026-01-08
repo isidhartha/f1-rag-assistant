@@ -1519,3 +1519,7 @@ All notable changes are documented here.
 - fix: resolve HTML entity encoding in email template
 
 
+### 2025-07-09
+- docs: document all required environment variables
+
+
