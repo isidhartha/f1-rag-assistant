@@ -1523,3 +1523,7 @@ All notable changes are documented here.
 - docs: document all required environment variables
 
 
+### 2025-07-10
+- docs: add RAG pipeline explanation to architecture.md
+
+
