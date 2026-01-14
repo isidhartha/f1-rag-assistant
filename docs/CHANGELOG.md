@@ -1531,3 +1531,7 @@ All notable changes are documented here.
 - test: add unit tests for portfolio CSV parser
 
 
+### 2025-07-24
+- fix: handle empty vector store gracefully on first query
+
+
