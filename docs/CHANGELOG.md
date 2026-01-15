@@ -1727,3 +1727,7 @@ All notable changes are documented here.
 - fix: handle empty vector store gracefully on first query
 
 
+### 2026-01-15
+- chore: configure tsconfig strict mode
+
+
