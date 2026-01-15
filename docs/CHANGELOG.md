@@ -1535,3 +1535,7 @@ All notable changes are documented here.
 - fix: handle empty vector store gracefully on first query
 
 
+### 2025-07-28
+- test: add integration test for Trigger.dev job definition
+
+
