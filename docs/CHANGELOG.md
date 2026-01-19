@@ -1543,3 +1543,7 @@ All notable changes are documented here.
 - feat: implement OpenAI embeddings for semantic indexing
 
 
+### 2025-08-05
+- fix: handle missing race data for sprint race weekends
+
+
