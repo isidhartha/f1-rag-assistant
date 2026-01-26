@@ -1559,3 +1559,7 @@ All notable changes are documented here.
 - perf: implement parallel ticker fetching with Promise.all
 
 
+### 2025-09-04
+- fix: resolve HTML entity encoding in email template
+
+
