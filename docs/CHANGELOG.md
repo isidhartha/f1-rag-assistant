@@ -1735,3 +1735,7 @@ All notable changes are documented here.
 - feat: implement Trigger.dev scheduled job scaffold
 
 
+### 2026-01-29
+- fix: handle incomplete FastF1 data for cancelled races
+
+
