@@ -1571,3 +1571,7 @@ All notable changes are documented here.
 - docs: add troubleshooting guide for common API errors
 
 
+### 2025-09-18
+- chore: configure tsconfig strict mode
+
+
