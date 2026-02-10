@@ -1583,3 +1583,7 @@ All notable changes are documented here.
 - test: add integration test for Trigger.dev job definition
 
 
+### 2025-10-07
+- feat: implement structured race summary prompt template
+
+
