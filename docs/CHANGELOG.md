@@ -1747,3 +1747,7 @@ All notable changes are documented here.
 - fix: fix email subject encoding for special characters
 
 
+### 2026-02-13
+- feat: add OpenAI GPT-4o integration for content generation
+
+
