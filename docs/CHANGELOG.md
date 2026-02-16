@@ -1595,3 +1595,7 @@ All notable changes are documented here.
 - feat: add GPT-4o answer generation with source citations
 
 
+### 2025-10-12
+- refactor: extract HTML email template to separate module
+
+
