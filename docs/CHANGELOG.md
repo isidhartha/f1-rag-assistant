@@ -1599,3 +1599,7 @@ All notable changes are documented here.
 - refactor: extract HTML email template to separate module
 
 
+### 2025-10-16
+- fix: handle cold-start API key validation failure
+
+
