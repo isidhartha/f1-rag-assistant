@@ -1607,3 +1607,7 @@ All notable changes are documented here.
 - refactor: move Zod schemas to dedicated types.ts file
 
 
+### 2025-10-20
+- feat: implement dry-run mode for testing without email send
+
+
