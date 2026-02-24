@@ -1615,3 +1615,7 @@ All notable changes are documented here.
 - perf: cache embeddings for repeated identical queries
 
 
+### 2025-10-24
+- test: add Zod schema validation tests
+
+
