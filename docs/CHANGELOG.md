@@ -1755,3 +1755,7 @@ All notable changes are documented here.
 - feat: implement CLI for ingest and query commands
 
 
+### 2026-02-26
+- chore: pin trigger.dev packages to stable release
+
+
