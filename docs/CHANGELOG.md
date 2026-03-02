@@ -1627,3 +1627,7 @@ All notable changes are documented here.
 - fix: fix text chunking at Unicode character boundaries
 
 
+### 2025-10-27
+- perf: cache embeddings for repeated identical queries
+
+
