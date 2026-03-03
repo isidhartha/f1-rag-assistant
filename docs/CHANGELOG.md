@@ -1759,3 +1759,7 @@ All notable changes are documented here.
 - chore: pin trigger.dev packages to stable release
 
 
+### 2026-03-03
+- test: add email template rendering snapshot test
+
+
