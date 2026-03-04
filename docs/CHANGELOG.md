@@ -1635,3 +1635,7 @@ All notable changes are documented here.
 - fix: handle yFinance symbol not found error gracefully
 
 
+### 2025-10-31
+- feat: add sector allocation breakdown in portfolio report
+
+
