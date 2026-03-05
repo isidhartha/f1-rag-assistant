@@ -1639,3 +1639,7 @@ All notable changes are documented here.
 - feat: add sector allocation breakdown in portfolio report
 
 
+### 2025-11-05
+- docs: update docs/API.md with job input and output schema
+
+
