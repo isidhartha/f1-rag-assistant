@@ -1647,3 +1647,7 @@ All notable changes are documented here.
 - perf: cache embeddings for repeated identical queries
 
 
+### 2025-11-08
+- fix: fix Zod union type validation for optional fields
+
+
