@@ -1767,3 +1767,7 @@ All notable changes are documented here.
 - fix: resolve FastF1 subprocess timeout with configurable limit
 
 
+### 2026-03-11
+- fix: resolve HTML entity encoding in email template
+
+
