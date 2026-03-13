@@ -1655,3 +1655,7 @@ All notable changes are documented here.
 - feat: implement OpenAI embeddings for semantic indexing
 
 
+### 2025-11-13
+- perf: cache embeddings for repeated identical queries
+
+
