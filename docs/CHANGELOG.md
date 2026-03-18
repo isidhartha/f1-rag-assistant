@@ -1663,3 +1663,7 @@ All notable changes are documented here.
 - feat: add OpenAI GPT-4o integration for content generation
 
 
+### 2025-11-15
+- chore: configure tsconfig strict mode
+
+
