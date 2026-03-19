@@ -1667,3 +1667,7 @@ All notable changes are documented here.
 - chore: configure tsconfig strict mode
 
 
+### 2025-11-17
+- test: add Zod schema validation tests
+
+
