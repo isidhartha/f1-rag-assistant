@@ -1671,3 +1671,7 @@ All notable changes are documented here.
 - test: add Zod schema validation tests
 
 
+### 2025-11-27
+- fix: handle yFinance symbol not found error gracefully
+
+
