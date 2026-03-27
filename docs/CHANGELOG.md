@@ -1683,3 +1683,7 @@ All notable changes are documented here.
 - docs: document portfolio CSV format with example
 
 
+### 2025-12-06
+- feat: implement structured race summary prompt template
+
+
