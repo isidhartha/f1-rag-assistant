@@ -1775,3 +1775,7 @@ All notable changes are documented here.
 - refactor: move Zod schemas to dedicated types.ts file
 
 
+### 2026-03-28
+- style: fix eslint violations across job handlers
+
+
