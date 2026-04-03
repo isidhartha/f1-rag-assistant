@@ -1699,3 +1699,7 @@ All notable changes are documented here.
 - refactor: move Zod schemas to dedicated types.ts file
 
 
+### 2025-12-15
+- docs: document portfolio CSV format with example
+
+
