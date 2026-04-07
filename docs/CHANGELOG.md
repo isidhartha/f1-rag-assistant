@@ -1707,3 +1707,7 @@ All notable changes are documented here.
 - chore: add husky pre-commit hooks for lint and format
 
 
+### 2025-12-18
+- feat: add exponential backoff retry for API failures
+
+
