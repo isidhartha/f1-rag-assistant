@@ -1783,3 +1783,7 @@ All notable changes are documented here.
 - fix: fix OpenAI token limit for long race summaries
 
 
+### 2026-04-08
+- test: add integration test for Trigger.dev job definition
+
+
