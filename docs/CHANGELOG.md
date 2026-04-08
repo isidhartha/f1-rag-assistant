@@ -1711,3 +1711,7 @@ All notable changes are documented here.
 - feat: add exponential backoff retry for API failures
 
 
+### 2025-12-26
+- fix: fix text chunking at Unicode character boundaries
+
+
