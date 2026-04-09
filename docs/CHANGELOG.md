@@ -1715,3 +1715,7 @@ All notable changes are documented here.
 - fix: fix text chunking at Unicode character boundaries
 
 
+### 2025-12-31
+- refactor: extract chunking logic into reusable utility
+
+
