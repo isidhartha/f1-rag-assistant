@@ -1787,3 +1787,7 @@ All notable changes are documented here.
 - test: add integration test for Trigger.dev job definition
 
 
+### 2026-04-14
+- feat: implement performance comparison vs benchmark
+
+
