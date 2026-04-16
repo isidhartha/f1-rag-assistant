@@ -1731,3 +1731,7 @@ All notable changes are documented here.
 - chore: configure tsconfig strict mode
 
 
+### 2026-01-28
+- feat: implement Trigger.dev scheduled job scaffold
+
+
