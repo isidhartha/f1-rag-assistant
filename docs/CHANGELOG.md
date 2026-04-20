@@ -1739,3 +1739,7 @@ All notable changes are documented here.
 - fix: handle incomplete FastF1 data for cancelled races
 
 
+### 2026-01-30
+- perf: implement parallel ticker fetching with Promise.all
+
+
