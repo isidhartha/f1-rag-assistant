@@ -1751,3 +1751,7 @@ All notable changes are documented here.
 - feat: add OpenAI GPT-4o integration for content generation
 
 
+### 2026-02-17
+- feat: implement CLI for ingest and query commands
+
+
