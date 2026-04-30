@@ -1799,3 +1799,7 @@ All notable changes are documented here.
 - feat: implement yfin.dev price fetch per ticker symbol
 
 
+### 2026-04-30
+- feat: implement dry-run mode for testing without email send
+
+
