@@ -1763,3 +1763,7 @@ All notable changes are documented here.
 - test: add email template rendering snapshot test
 
 
+### 2026-03-04
+- fix: resolve FastF1 subprocess timeout with configurable limit
+
+
