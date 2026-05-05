@@ -1807,3 +1807,7 @@ All notable changes are documented here.
 - fix: resolve FastF1 subprocess timeout with configurable limit
 
 
+### 2026-05-05
+- feat: add exponential backoff retry for API failures
+
+
