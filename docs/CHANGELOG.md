@@ -1771,3 +1771,7 @@ All notable changes are documented here.
 - fix: resolve HTML entity encoding in email template
 
 
+### 2026-03-12
+- refactor: move Zod schemas to dedicated types.ts file
+
+
