@@ -1779,3 +1779,7 @@ All notable changes are documented here.
 - style: fix eslint violations across job handlers
 
 
+### 2026-04-02
+- fix: fix OpenAI token limit for long race summaries
+
+
