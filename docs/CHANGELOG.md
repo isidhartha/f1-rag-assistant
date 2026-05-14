@@ -1791,3 +1791,7 @@ All notable changes are documented here.
 - feat: implement performance comparison vs benchmark
 
 
+### 2026-04-19
+- test: add email template rendering snapshot test
+
+
