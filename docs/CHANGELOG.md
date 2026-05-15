@@ -1795,3 +1795,7 @@ All notable changes are documented here.
 - test: add email template rendering snapshot test
 
 
+### 2026-04-26
+- feat: implement yfin.dev price fetch per ticker symbol
+
+
