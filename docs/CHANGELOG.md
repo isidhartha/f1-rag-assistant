@@ -1827,3 +1827,7 @@ All notable changes are documented here.
 - test: add integration test for Trigger.dev job definition
 
 
+### 2026-05-17
+- fix: fix text chunking at Unicode character boundaries
+
+
