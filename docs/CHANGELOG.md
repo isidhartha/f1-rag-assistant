@@ -1803,3 +1803,7 @@ All notable changes are documented here.
 - feat: implement dry-run mode for testing without email send
 
 
+### 2026-05-03
+- fix: resolve FastF1 subprocess timeout with configurable limit
+
+
