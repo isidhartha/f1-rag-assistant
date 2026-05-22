@@ -1811,3 +1811,7 @@ All notable changes are documented here.
 - feat: add exponential backoff retry for API failures
 
 
+### 2026-05-07
+- feat: implement structured race summary prompt template
+
+
