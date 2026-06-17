@@ -1819,3 +1819,7 @@ All notable changes are documented here.
 - feat: add Zod validation for all job input and output types
 
 
+### 2026-05-15
+- feat: implement structured race summary prompt template
+
+
