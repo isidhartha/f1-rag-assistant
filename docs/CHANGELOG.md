@@ -1831,3 +1831,7 @@ All notable changes are documented here.
 - fix: fix text chunking at Unicode character boundaries
 
 
+### 2026-05-19
+- feat: implement FastF1 Python subprocess integration
+
+
