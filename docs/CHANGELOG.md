@@ -1835,3 +1835,7 @@ All notable changes are documented here.
 - feat: implement FastF1 Python subprocess integration
 
 
+### 2026-05-21
+- style: run prettier on all TypeScript source files
+
+
