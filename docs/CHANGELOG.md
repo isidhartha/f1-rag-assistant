@@ -1843,3 +1843,7 @@ All notable changes are documented here.
 - fix: resolve job retry causing duplicate email delivery
 
 
+### 2026-06-26
+- feat: add portfolio CSV parser and Zod schema validation
+
+
