@@ -1839,3 +1839,7 @@ All notable changes are documented here.
 - style: run prettier on all TypeScript source files
 
 
+### 2026-06-20
+- fix: resolve job retry causing duplicate email delivery
+
+
