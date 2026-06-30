@@ -1851,3 +1851,7 @@ All notable changes are documented here.
 - feat: add configurable text chunking with overlap
 
 
+### 2026-06-30
+- feat: implement Resend email dispatch with HTML template
+
+
