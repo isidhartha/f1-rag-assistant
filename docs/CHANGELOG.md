@@ -1847,3 +1847,7 @@ All notable changes are documented here.
 - feat: add portfolio CSV parser and Zod schema validation
 
 
+### 2026-06-29
+- feat: add configurable text chunking with overlap
+
+
