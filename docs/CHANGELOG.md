@@ -1855,3 +1855,7 @@ All notable changes are documented here.
 - feat: implement Resend email dispatch with HTML template
 
 
+### 2026-07-01
+- feat: add chart image generation and email attachment
+
+
