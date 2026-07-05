@@ -1859,3 +1859,7 @@ All notable changes are documented here.
 - feat: add chart image generation and email attachment
 
 
+### 2026-07-05
+- feat: add configurable text chunking with overlap
+
+
