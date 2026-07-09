@@ -1,5 +1,7 @@
 # F1 RAG Assistant
 
+[![Discussions](https://img.shields.io/github/discussions/isidhartha/f1-rag-assistant)](https://github.com/isidhartha/f1-rag-assistant/discussions)
+
 A Retrieval-Augmented Generation (RAG) assistant for Formula 1 knowledge. Ingests race documents, regulations, and historical results, embeds them into a vector store, then answers natural language queries with GPT-4o and cited sources.
 
 ## Features
