@@ -1,5 +1,7 @@
 # F1 RAG Assistant
 
+[![Discussions](https://img.shields.io/github/discussions/isidhartha/f1-rag-assistant)](https://github.com/isidhartha/f1-rag-assistant/discussions)
+
 A Retrieval-Augmented Generation pipeline for answering Formula 1 questions using a vector database. You point it at URLs or text files, it scrapes and chunks the content, embeds it with OpenAI's embedding model, and stores the vectors in DataStax AstraDB. Then when you ask a question, it embeds the query, pulls the closest chunks from the vector store, and passes them to GPT-4o to generate a grounded answer.
 
 The ingest script starts from a list of URLs — Wikipedia pages, race reports, regulation documents, whatever you want in the knowledge base. Playwright handles scraping so JavaScript-rendered pages work correctly. After chunking, it generates an embedding for each chunk and uploads them to an AstraDB collection. The answer script embeds your question, queries the collection for the top matches, and sends the retrieved text as context to GPT-4o.
