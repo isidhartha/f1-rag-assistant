@@ -4,6 +4,8 @@
 
 A Retrieval-Augmented Generation pipeline for answering Formula 1 questions using a vector database. You point it at URLs or text files, it scrapes and chunks the content, embeds it with OpenAI's embedding model, and stores the vectors in DataStax AstraDB. Then when you ask a question, it embeds the query, pulls the closest chunks from the vector store, and passes them to GPT-4o to generate a grounded answer.
 
+I kept wanting to ask specific questions about F1 technical regulations and historical race data but had to read through PDFs manually. This project builds a retrieval pipeline over those documents so you can ask questions in plain English and get answers grounded in the actual source material.
+
 The ingest script starts from a list of URLs — Wikipedia pages, race reports, regulation documents, whatever you want in the knowledge base. Playwright handles scraping so JavaScript-rendered pages work correctly. After chunking, it generates an embedding for each chunk and uploads them to an AstraDB collection. The answer script embeds your question, queries the collection for the top matches, and sends the retrieved text as context to GPT-4o.
 
 A concrete example: asking "Why are George Russell and Max Verstappen arguing after Qatar 2024?" returns an answer pulled from the scraped article context rather than the model's pre-training knowledge, so it can reason accurately about events up to whenever you last ran the ingest.
@@ -78,7 +80,18 @@ flowchart LR
 
 ## Demo
 
-> Output examples coming soon.
+![Desktop view](docs/images/screenshot_desktop.png)
+
+![Feature highlight](docs/images/screenshot_feature.png)
+
+<details>
+<summary>Mobile / compact view</summary>
+
+![Mobile view](docs/images/screenshot_mobile.png)
+
+</details>
+
+![Demo walkthrough](docs/images/demo.gif)
 
 ## Contributing
 
